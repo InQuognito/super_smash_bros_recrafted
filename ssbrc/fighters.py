@@ -1944,7 +1944,7 @@ fighters = {
 			'counter': {
 				'type': 'weapon',
 				'stats': {
-					'attack_damage': 3,
+					'attack_damage': 5,
 					'attack_speed': 3.5
 				},
 				'default': {
@@ -5044,7 +5044,7 @@ def fighter_storage():
 
 				item_entry['group'] = init_stat('group', item_path, 'ssbrc')
 
-				for skin in chain(['default'], path['skins']):
+				for skin in chain(['default', 'gold'], path['skins']):
 					init_item_data(fighter, skin, item, item_entry)
 
 				item_data[item] = item_entry

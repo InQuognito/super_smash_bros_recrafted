@@ -1,16 +1,20 @@
 {
 	"type": "minecraft:div",
 	"left": {
-		"type": "minecraft:pow",
-		"base": {
-			"type": "minecraft:from_int",
-			"input": {
-				"type": "minecraft:score",
-				"target": "this",
-				"score": "health"
-			}
-		},
-		"exponent": 0.75
+		"type": "minecraft:sub",
+		"left": 100,
+		"right": {
+			"type": "minecraft:pow",
+			"base": {
+				"type": "minecraft:from_int",
+				"input": {
+					"type": "minecraft:score",
+					"target": "this",
+					"score": "health"
+				}
+			},
+			"exponent": 0.75
+		}
 	},
 	"right": 5
 }
