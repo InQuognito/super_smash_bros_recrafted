@@ -19,118 +19,143 @@
 					"text": "Added a Capture the Flag game mode\n\n"
 				},
 				{
-					"text": "Added a new universal skin 'Subspace', granted upon winning 10 Capture the Flag games as each fighter\n\n"
+					"text": "Added a new universal skin 'Subspace', granted upon winning 10 Capture the Flag games as each fighter\n\n",
+					"color": "gray"
 				},
 				{
 					"text": "Added a double jump to all fighters, introducing a universal recovery. Various fighters have unique double jumps or additional jumps\n\n"
 				},
 				{
-					"text": "Added a victory podium complete with music and fireworks, bringing some much needed post-game fanfare\n\n\n"
+					"text": "Added a victory podium complete with music and fireworks, bringing some much needed post-game fanfare\n\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "Gameplay\n"
+					"text": "Gameplay\n\n",
+					"color": "yellow",
+					"bold": true,
+					"underlined": true
 				},
 				{
-					"text": "- Reworked the health system to be a custom scale out of 400. The reasoning for this was mostly backend, but allows for some more fine-tuned balance changes that you will see reflected in the changelog\n"
+					"text": "Reworked the health system to be a custom scale out of 400. The reasoning for this was mostly backend, but allows for some more fine-tuned balance changes that you will see reflected in the changelog\n\n"
 				},
 				{
-					"text": "- Melee weapons can no longer swing off cooldown. Probably one of the most sweeping changes in this update, this creates some much needed spacing and punishing opportunities inbetween missed melee swings\n"
+					"text": "Melee weapons can no longer swing off cooldown. Probably one of the most sweeping changes in this update, this creates some much needed spacing and punishing opportunities inbetween missed melee swings\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "- Doubled safe fall distance from 6 -> 12 blocks and fall damage multiplier from 1x -> 2x. This will mean fall damage happens much less frequently, but is much more dangerous at higher elevations\n"
+					"text": "Doubled safe fall distance from 6 -> 12 blocks and fall damage multiplier from 1x -> 2x. This will mean fall damage happens much less frequently, but is much more dangerous at higher elevations\n\n"
 				},
 				{
-					"text": "- Burning now deals 1 damage every tick\n"
+					"text": "Burning now deals 1 damage every tick\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "- Poison now deals 10 damage every second\n"
+					"text": "Poison now deals 10 damage every second\n\n"
 				},
 				{
-					"text": "- Doubled safe fall distance from 6 -> 12 blocks and fall damage multiplier from 1x -> 2x. This will mean fall damage happens much less frequently, but is much more dangerous at higher elevations\n\n"
+					"text": "Doubled safe fall distance from 6 -> 12 blocks and fall damage multiplier from 1x -> 2x. This will mean fall damage happens much less frequently, but is much more dangerous at higher elevations\n\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "Fighters\n"
+					"text": "Fighters\n\n",
+					"color": "yellow",
+					"bold": true,
+					"underlined": true
 				},
 				{
-					"text": "- Added Princess Peach\n"
+					"text": "Added Princess Peach\n\n"
 				},
 				{
-					"text": "- Added Toon Link\n"
+					"text": "Added Toon Link\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "- Added Gooey\n"
+					"text": "Added Gooey\n\n"
 				},
 				{
-					"text": "- Added Lucario\n"
+					"text": "Added Lucario\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "- Added Ice Climbers\n"
+					"text": "Added Ice Climbers\n\n"
 				},
 				{
-					"text": "- Added Roy\n"
+					"text": "Added Roy\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "- Added Raiden\n"
+					"text": "Added Raiden\n\n"
 				},
 				{
-					"text": "- Added Villager\n"
+					"text": "Added Villager\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "- Added Terry\n"
+					"text": "Added Terry\n\n"
 				},
 				{
-					"text": "- Mario\n"
+					"text": "Mario\n\n",
+					"color": "yellow"
 				},
 				{
-					"text": "  - Added 'Tennis: Aces' skin\n"
+					"text": "Added 'Tennis: Aces' skin\n\n"
 				},
 				{
-					"text": "  - Reduced shield breaking on Hammer (5s > 2.5s)\n"
+					"text": "Reduced shield breaking on Hammer (5s > 2.5s)\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "  - Reduced knockback on Stomp (100% > 10%)\n"
+					"text": "Reduced knockback on Stomp (100% > 10%)\n\n"
 				},
 				{
-					"text": "  - Super Jump now requires you to stay in place to charge\n"
+					"text": "Super Jump now requires you to stay in place to charge\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "- Luigi\n"
+					"text": "- Luigi\n\n",
+					"color": "yellow"
 				},
 				{
-					"text": "  - Added 'Tennis: Aces' skin\n"
+					"text": "  - Added 'Tennis: Aces' skin\n\n"
 				},
 				{
-					"text": "  - Reduced shield breaking on Hammer (5s > 2.5s)\n"
+					"text": "  - Reduced shield breaking on Hammer (5s > 2.5s)\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "  - Increased speed of Ice Ball (6 m/s > 6.5 m/s)\n"
+					"text": "  - Increased speed of Ice Ball (6 m/s > 6.5 m/s)\n\n"
 				},
 				{
-					"text": "  - Reduced knockback on Stomp (100% > 10%)\n"
+					"text": "  - Reduced knockback on Stomp (100% > 10%)\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "  - Super Jump now requires you to stay in place to charge\n"
+					"text": "  - Super Jump now requires you to stay in place to charge\n\n"
 				},
 				{
-					"text": "- Bowser\n"
+					"text": "- Bowser\n\n",
+					"color": "yellow"
 				},
 				{
-					"text": "  - Added 'Flower Power' skin\n"
+					"text": "  - Added 'Flower Power' skin\n\n"
 				},
 				{
-					"text": "  - Added 'Dry Bowser' skin\n"
+					"text": "  - Added 'Dry Bowser' skin\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "  - Added 'Rookie' skin\n"
+					"text": "  - Added 'Rookie' skin\n\n"
 				},
 				{
-					"text": "  - Updated Power Band model\n"
+					"text": "  - Updated Power Band model\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "  - Reworked Rage\n"
+					"text": "  - Reworked Rage\n\n"
 				},
 				{
-					"text": "    - Current Rage is now shown on the HUD\n"
+					"text": "    - Current Rage is now shown on the HUD\n\n",
+					"color": "gray"
 				},
 				{
 					"text": "    - Must now be opted into by pressing ",
@@ -139,15 +164,16 @@
 							"keybind": "key.drop"
 						},
 						{
-							"text": " when full\n"
+							"text": " when full\n\n"
 						}
 					]
 				},
 				{
-					"text": "    - Can now be used multiple times per stock\n"
+					"text": "    - Can now be used multiple times per stock\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "    - Reduced invulnerability time (3s > 1.5s)\n"
+					"text": "    - Reduced invulnerability time (3s > 1.5s)\n\n"
 				},
 				{
 					"text": "  - Fire Breath is now channeled by holding ",
@@ -155,65 +181,78 @@
 						{
 							"keybind": "key.use"
 						},
-						"\n"
-					]
+						"\n\n"
+					],
+					"color": "gray"
 				},
 				{
-					"text": "  - Added a fireball that can be fired with a short press\n"
+					"text": "  - Added a fireball that can be fired with a short press\n\n"
 				},
 				{
-					"text": "  - Removed Thorns enchantment\n\n"
+					"text": "  - Removed Thorns enchantment\n\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "Stages\n"
+					"text": "Stages\n\n",
+					"color": "yellow",
+					"bold": true,
+					"underlined": true
 				},
 				{
-					"text": "- Added Fountain of Dreams\n"
+					"text": "- Added Fountain of Dreams\n\n"
 				},
 				{
-					"text": "  - Added 'Fatal Blooms in Moonlight' track\n"
+					"text": "  - Added 'Fatal Blooms in Moonlight' track\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "  - Added 'Gourmet Race (Melee)' track\n"
+					"text": "  - Added 'Gourmet Race (Melee)' track\n\n"
 				},
 				{
-					"text": "- Added Gyromite\n"
+					"text": "- Added Gyromite\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "  - Added 'Gyromite - Game A' track\n"
+					"text": "  - Added 'Gyromite - Game A' track\n\n"
 				},
 				{
-					"text": "  - Added 'Gyromite / Stack Up Medley' track\n"
+					"text": "  - Added 'Gyromite / Stack Up Medley' track\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "- Added Hollow Bastion\n"
+					"text": "- Added Hollow Bastion\n\n"
 				},
 				{
-					"text": "  - Added 'The 13th Struggle' track\n"
+					"text": "  - Added 'The 13th Struggle' track\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "- Added Hoenn Pokemon League\n"
+					"text": "- Added Hoenn Pokemon League\n\n"
 				},
 				{
-					"text": "  - Added 'Victory Road (Pokemon Ruby / Pokemon Sapphire)' track\n"
+					"text": "  - Added 'Victory Road (Pokemon Ruby / Pokemon Sapphire)' track\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "  - Added 'VS Champion Steven' track\n"
+					"text": "  - Added 'VS Champion Steven' track\n\n"
 				},
 				{
-					"text": "- Added Midgar\n"
+					"text": "- Added Midgar\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "  - Added 'Fight On!' track\n"
+					"text": "  - Added 'Fight On!' track\n\n"
 				},
 				{
-					"text": "  - Added 'Let the Battles Begin' track\n"
+					"text": "  - Added 'Let the Battles Begin' track\n\n",
+					"color": "gray"
 				},
 				{
-					"text": "  - Added 'One-Winged Angel' track\n"
+					"text": "  - Added 'One-Winged Angel' track\n\n"
 				},
 				{
-					"text": "- Added Minecraft World, which comes in five variants\n"
+					"text": "- Added Minecraft World, which comes in five variants\n\n",
+					"color": "gray"
 				}
 			],
 			"width": 500
