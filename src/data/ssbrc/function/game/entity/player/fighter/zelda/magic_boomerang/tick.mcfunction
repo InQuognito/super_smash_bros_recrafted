@@ -10,12 +10,11 @@ scoreboard players add @s temp 1
 execute unless score @s temp matches 40.. rotated as @s run teleport @s ^ ^ ^1
 execute if score @s temp matches 40.. facing entity @a[predicate=ssbrc:owner,limit=1] eyes run function ssbrc:game/entity/player/fighter/zelda/magic_boomerang/return
 
-scoreboard players operation #mod temp = @s temp
-scoreboard players operation #mod temp %= #6 const
-execute if score #mod temp matches 0 run function ssbrc:game/entity/player/fighter/toon_link/toon_link_boomerang/animation/1
-execute if score #mod temp matches 2 run function ssbrc:game/entity/player/fighter/toon_link/toon_link_boomerang/animation/2
-execute if score #mod temp matches 4 run function ssbrc:game/entity/player/fighter/toon_link/toon_link_boomerang/animation/3
-scoreboard players reset #mod temp
+scoreboard players operation #cache temp = @s temp
+scoreboard players operation #cache temp %= #6 const
+execute if score #cache temp matches 0 run function ssbrc:game/entity/player/fighter/toon_link/toon_link_boomerang/animation/1
+execute if score #cache temp matches 2 run function ssbrc:game/entity/player/fighter/toon_link/toon_link_boomerang/animation/2
+execute if score #cache temp matches 4 run function ssbrc:game/entity/player/fighter/toon_link/toon_link_boomerang/animation/3
 
 scoreboard players operation #cache temp = @s temp
 scoreboard players operation #cache temp %= #3 const

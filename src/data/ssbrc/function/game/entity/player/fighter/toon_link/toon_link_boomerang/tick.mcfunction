@@ -15,3 +15,7 @@ scoreboard players operation #cache temp %= #6 const
 execute if score #cache temp matches 0 run function ssbrc:game/entity/player/fighter/toon_link/toon_link_boomerang/animation/1
 execute if score #cache temp matches 2 run function ssbrc:game/entity/player/fighter/toon_link/toon_link_boomerang/animation/2
 execute if score #cache temp matches 4 run function ssbrc:game/entity/player/fighter/toon_link/toon_link_boomerang/animation/3
+
+scoreboard players operation #cache temp = @s temp
+scoreboard players operation #cache temp %= #3 const
+execute if score #cache temp matches 0 run playsound ssbrc:fighter.link.boomerang.loop player @a
