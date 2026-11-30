@@ -1,5 +1,6 @@
 function ssbrc:game/entity/player/fighter/altered_beast/kits/update {form: "weretiger"}
 
+attribute @s minecraft:jump_strength modifier add ssbrc:form .25 add_multiplied_base
 attribute @s minecraft:safe_fall_distance modifier add ssbrc:form 9 add_multiplied_base
 
 scoreboard players add @s absorption 40

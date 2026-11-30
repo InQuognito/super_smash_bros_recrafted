@@ -2772,8 +2772,7 @@ fighters = {
 		'series': 'sonic_the_hedgehog',
 		'stats': {
 			'movement_speed': 0.1,
-			'jump_strength': 'high',
-			'double_jump_strength': 0
+			'jump_strength': 'high'
 		},
 		'color': 'blue',
 		'alignment': 'hero',

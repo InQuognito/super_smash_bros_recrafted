@@ -21,3 +21,5 @@ execute if score #cache temp matches 18 unless score $sector_z stage_vote matche
 execute if score #cache temp matches 19 unless score $suzaku_castle stage_vote matches 1000.. run return run function ssbrc:game/pre_game/stage_select/featured/get {id: "suzaku_castle"}
 execute if score #cache temp matches 20 unless score $planet_epp stage_vote matches 1000.. run return run function ssbrc:game/pre_game/stage_select/featured/get {id: "planet_epp"}
 execute if score #cache temp matches 21 unless score $yggdrasils_altar stage_vote matches 1000.. run return run function ssbrc:game/pre_game/stage_select/featured/get {id: "yggdrasils_altar"}
+
+function ssbrc:game/pre_game/stage_select/featured/size/medium

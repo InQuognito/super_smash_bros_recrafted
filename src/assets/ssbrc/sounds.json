@@ -2746,6 +2746,15 @@
 			}
 		]
 	},
+	"fighter.sonic.dash": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/sonic/dash",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
 	"fighter.sonic.jump": {
 		"sounds": [
 			{

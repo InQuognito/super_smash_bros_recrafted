@@ -15,3 +15,5 @@ execute if score #cache temp matches 12 unless score $saturn_valley stage_vote m
 execute if score #cache temp matches 13 unless score $sector_z stage_vote matches 1000.. run return run function ssbrc:game/pre_game/stage_select/featured/get {id: "sector_z"}
 execute if score #cache temp matches 14 unless score $shadow_moses_island stage_vote matches 1000.. run return run function ssbrc:game/pre_game/stage_select/featured/get {id: "shadow_moses_island"}
 execute if score #cache temp matches 15 unless score $wily_castle stage_vote matches 1000.. run return run function ssbrc:game/pre_game/stage_select/featured/get {id: "wily_castle"}
+
+function ssbrc:game/pre_game/stage_select/featured/size/large

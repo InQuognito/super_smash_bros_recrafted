@@ -11,3 +11,5 @@ execute if score #cache temp matches 8 unless score $planet_zebes stage_vote mat
 execute if score #cache temp matches 9 unless score $pyrosphere stage_vote matches 1000.. run return run function ssbrc:game/pre_game/stage_select/featured/get {id: "pyrosphere"}
 execute if score #cache temp matches 10 unless score $spear_pillar stage_vote matches 1000.. run return run function ssbrc:game/pre_game/stage_select/featured/get {id: "spear_pillar"}
 execute if score #cache temp matches 11 unless score $tower_of_fate stage_vote matches 1000.. run return run function ssbrc:game/pre_game/stage_select/featured/get {id: "tower_of_fate"}
+
+function ssbrc:game/pre_game/stage_select/featured/size/small
