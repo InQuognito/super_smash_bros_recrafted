@@ -5,7 +5,7 @@ fillbiome -50 -50 -50 50 50 50 ssbrc:stage_select
 data modify storage ssbrc:temp cache.stage_select.game_mode set from storage ssbrc:data option.game_mode
 
 # Blank Diorama
-function ssbrc:game/pre_game/stage_select/diorama {highest: "random"}
+function ssbrc:game/pre_game/stage_select/diorama {highest: "random_stage"}
 
 function ssbrc:game/stage/loop {operation: "function ssbrc:game/pre_game/stage_select/reset"}
 scoreboard players set $random_stage stage_vote 0
