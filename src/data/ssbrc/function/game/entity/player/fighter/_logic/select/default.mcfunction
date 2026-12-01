@@ -19,7 +19,7 @@ execute unless data storage ssbrc:data option{teams: true} run team join ready @
 effect clear @s minecraft:glowing
 
 function ssbrc:game/pre_game/fighter_select/count/tick
-function ssbrc:game/pre_game/fighter_select/participation/check
+function ssbrc:game/pre_game/fighter_select/participation/logic
 
 clear @s *[minecraft:custom_data~{item: "skin_options"}]
 execute unless entity @s[tag=picking_random] run function ssbrc:game/item/init/type/generic { \
