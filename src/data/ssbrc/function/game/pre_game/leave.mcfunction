@@ -5,6 +5,6 @@ tag @s remove self
 function ssbrc:game/entity/player/_logic/leave_queue
 
 tag @s add exempt_influence
-function ssbrc:game/pre_game/fighter_select/count/activate
-function ssbrc:game/pre_game/fighter_select/participation/check
+function ssbrc:game/pre_game/fighter_select/count/tick
+function ssbrc:game/pre_game/fighter_select/participation/logic
 tag @s remove exempt_influence
