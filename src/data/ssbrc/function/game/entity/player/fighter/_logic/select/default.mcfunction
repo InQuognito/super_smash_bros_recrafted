@@ -18,7 +18,7 @@ execute if entity @s[team=spectator] run function ssbrc:game/team/join/red
 execute unless data storage ssbrc:data option{teams: true} run team join ready @s
 effect clear @s minecraft:glowing
 
-function ssbrc:game/pre_game/fighter_select/count/activate
+function ssbrc:game/pre_game/fighter_select/count/tick
 function ssbrc:game/pre_game/fighter_select/participation/check
 
 clear @s *[minecraft:custom_data~{item: "skin_options"}]

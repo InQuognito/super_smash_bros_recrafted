@@ -1,4 +1,4 @@
-function ssbrc:game/pre_game/fighter_select/count/activate
+function ssbrc:game/pre_game/fighter_select/count/tick
 
 execute if data storage ssbrc:data option{teams: true} run return run function ssbrc:game/post_game/winner/teams
 

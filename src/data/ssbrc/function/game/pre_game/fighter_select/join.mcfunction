@@ -13,7 +13,7 @@ scoreboard players add #old_players temp 1
 
 execute unless entity @s[tag=cannot_host] unless items entity @a container.* minecraft:written_book[minecraft:custom_data~{item: "options"}] run function ssbrc:game/options/set
 
-function ssbrc:game/pre_game/fighter_select/count/activate
+function ssbrc:game/pre_game/fighter_select/count/tick
 function ssbrc:game/pre_game/fighter_select/participation/check
 scoreboard players remove @s[tag=!exempt_influence,scores={influence=1..}] influence 1
 
