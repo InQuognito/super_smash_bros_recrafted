@@ -571,7 +571,7 @@ fighters = {
 				},
 				'default': {
 					'name': 'ssbrc.fighter.link.master_sword',
-					'color': 'aqua'
+					'color': 'blue'
 				},
 				'gold': {
 					'color': 'gold'

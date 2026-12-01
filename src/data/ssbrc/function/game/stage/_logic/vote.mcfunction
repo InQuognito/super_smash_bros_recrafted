@@ -36,10 +36,10 @@ $function ssbrc:game/entity/player/_logic/data/set {data: {temp: {selected_stage
 execute unless data storage ssbrc:data option{teams: true} run team join ready @s
 effect clear @s minecraft:glowing
 
-function ssbrc:game/pre_game/stage_select/calculate {function: "ssbrc:game/pre_game/stage_select/diorama"}
-
 $function ssbrc:game/pre_game/stage_select/stage_index/pages/$(page)
 
 scoreboard players add @s cooldown 10
 
 playsound minecraft:entity.experience_orb.pickup ui @s
+
+function ssbrc:game/pre_game/stage_select/calculate {function: "ssbrc:game/pre_game/stage_select/diorama"}
