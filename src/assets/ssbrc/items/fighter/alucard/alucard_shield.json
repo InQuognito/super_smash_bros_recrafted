@@ -1,6 +1,7 @@
 {
 	"model": {
 		"type": "minecraft:condition",
+		"property": "minecraft:using_item",
 		"on_false": {
 			"type": "minecraft:model",
 			"model": "ssbrc:fighter/alucard/item/alucard_shield/default"
@@ -8,31 +9,6 @@
 		"on_true": {
 			"type": "minecraft:model",
 			"model": "ssbrc:fighter/alucard/item/alucard_shield/default"
-		},
-		"property": "minecraft:using_item",
-		"transformation": {
-			"left_rotation": [
-				0,
-				0,
-				0,
-				1
-			],
-			"right_rotation": [
-				0,
-				0,
-				0,
-				1
-			],
-			"scale": [
-				1,
-				-1,
-				-1
-			],
-			"translation": [
-				0,
-				0,
-				0
-			]
 		}
 	}
 }
