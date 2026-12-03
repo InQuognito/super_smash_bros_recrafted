@@ -1,6 +1,6 @@
 tag @s add intangible
 
-scoreboard players set @s duration.1 40
+scoreboard players set @s duration.1 60
 
 execute if items entity @s armor.body *[minecraft:custom_data~{temp: {fighter: {form: "blood_metamorphosis"}}}] run function ssbrc:game/entity/player/fighter/alucard/mist/blood_metamorphosis
 
