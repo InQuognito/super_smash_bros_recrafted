@@ -1,20 +1,7 @@
 {
 	"model": {
-		"type": "minecraft:select",
-		"property": "minecraft:custom_model_data",
-		"cases": [
-			{
-				"when": "gold",
-				"model": {
-					"type": "minecraft:model",
-					"model": "ssbrc:fighter/donkey_kong/item/steel_keg/gold/model"
-				}
-			}
-		],
-		"fallback": {
-			"type": "minecraft:model",
-			"model": "ssbrc:fighter/donkey_kong/item/steel_keg/default/model"
-		}
+		"type": "minecraft:model",
+		"model": "ssbrc:fighter/donkey_kong/item/steel_keg/model"
 	},
 	"hand_animation_on_swap": false
 }

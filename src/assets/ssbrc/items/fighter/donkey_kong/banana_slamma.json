@@ -7,21 +7,21 @@
 				"threshold": 20,
 				"model": {
 					"type": "minecraft:model",
-					"model": "minecraft:block/barrel"
+					"model": "ssbrc:fighter/donkey_kong/item/barrel/model"
 				}
 			},
 			{
 				"threshold": 40,
 				"model": {
 					"type": "minecraft:model",
-					"model": "minecraft:item/tnt_minecart"
+					"model": "ssbrc:fighter/donkey_kong/item/tnt_barrel/model"
 				}
 			},
 			{
 				"threshold": 60,
 				"model": {
 					"type": "minecraft:model",
-					"model": "minecraft:item/iron_block"
+					"model": "ssbrc:fighter/donkey_kong/item/steel_keg/model"
 				}
 			}
 		],

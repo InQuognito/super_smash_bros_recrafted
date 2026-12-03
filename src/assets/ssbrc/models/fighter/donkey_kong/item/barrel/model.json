@@ -1,5 +1,8 @@
 {
-	"texture_size": [64, 64],
+	"textures": {
+		"base": "ssbrc:fighter/donkey_kong/item/barrel/model",
+		"particle": "ssbrc:fighter/donkey_kong/item/barrel/model"
+	},
 	"elements": [
 		{
 			"from": [4.8987, 11.08579, 2.32404],
@@ -516,23 +519,6 @@
 		},
 		"firstperson_lefthand": {
 			"rotation": [0, 90, 0]
-		},
-		"gui": {
-			"rotation": [25, 45, 0],
-			"scale": [0.75, 0.75, 0.75]
-		},
-		"head": {
-			"rotation": [0, 90, 0],
-			"translation": [0, -8, 0],
-			"scale": [4, 4, 4]
 		}
-	},
-	"groups": [
-		{
-			"name": "group",
-			"origin": [8, 8, 8],
-			"color": 0,
-			"children": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
-		}
-	]
+	}
 }

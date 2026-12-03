@@ -23,6 +23,7 @@ $item replace entity @s $(slot) with minecraft:shield[ \
 	}, \
 	minecraft:damage = 0, \
 	minecraft:enchantment_glint_override = false, \
+	minecraft:item_model = "ssbrc:fighter/$(fighter)/$(item)", \
 	minecraft:item_name = { \
 		translate: "$(name)", \
 		color: "$(color)", \
@@ -48,7 +49,3 @@ $item replace entity @s $(slot) with minecraft:shield[ \
 		speed_multiplier: .33, \
 	}, \
 ]
-
-#$item modify entity @s $(slot) ssbrc:fighter/$(fighter)/$(item)/$(model)
-
-#$item modify entity @s $(slot) ssbrc:fighter/$(fighter)/$(item)

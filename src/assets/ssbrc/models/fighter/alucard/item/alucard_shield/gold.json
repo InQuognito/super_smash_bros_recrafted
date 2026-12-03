@@ -1,0 +1,6 @@
+{
+	"parent": "ssbrc:fighter/alucard/item/alucard_shield/parent",
+	"textures": {
+		"base": "ssbrc:fighter/alucard/item/alucard_shield/gold/model"
+	}
+}

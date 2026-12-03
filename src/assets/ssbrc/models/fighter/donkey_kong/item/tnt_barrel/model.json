@@ -1,0 +1,7 @@
+{
+	"parent": "ssbrc:fighter/donkey_kong/item/barrel/model",
+	"textures": {
+		"base": "ssbrc:fighter/donkey_kong/item/tnt_barrel/model",
+		"particle": "ssbrc:fighter/donkey_kong/item/tnt_barrel/model"
+	}
+}
