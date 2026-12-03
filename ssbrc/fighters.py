@@ -1524,7 +1524,7 @@ fighters = {
 				}
 			},
 			'leech_seed': {
-				'type': 'ability',
+				'type': 'consumable',
 				'stats': {
 					'cooldown_group': 'pokemon_trainer/leech_seed',
 					'cooldown': 5,
