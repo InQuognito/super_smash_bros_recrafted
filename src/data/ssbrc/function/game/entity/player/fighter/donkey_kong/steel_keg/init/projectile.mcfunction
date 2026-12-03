@@ -1,8 +1,7 @@
 tag @s add steel_keg
 
-function ssbrc:game/item/init/slot {item: "steel_keg", slot: "contents", class: "weapon", type: "hybrid"}
-item replace entity @s contents with minecraft:stick[ \
-	minecraft:item_model = "minecraft:iron_block", \
+item replace entity @s armor.head with minecraft:stick[ \
+	minecraft:item_model = "ssbrc:fighter/donkey_kong/steel_keg", \
 ]
 
 data merge entity @s { \

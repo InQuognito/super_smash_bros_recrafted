@@ -1,6 +1,8 @@
 tag @s add barrel
 
-function ssbrc:game/item/init/slot {item: "barrel", slot: "armor.head", class: "weapon", type: "hybrid"}
+item replace entity @s armor.head with minecraft:stick[ \
+	minecraft:item_model = "ssbrc:fighter/donkey_kong/barrel", \
+]
 
 data merge entity @s { \
 	data: { \
