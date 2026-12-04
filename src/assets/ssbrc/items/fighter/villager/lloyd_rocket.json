@@ -4,10 +4,10 @@
 		"property": "minecraft:custom_model_data",
 		"cases": [
 			{
-				"when": "gold",
+				"when": "new_leaf",
 				"model": {
 					"type": "minecraft:model",
-					"model": "ssbrc:fighter/villager/item/lloyd_rocket/gold"
+					"model": "ssbrc:fighter/villager/item/lloyd_rocket/new_leaf"
 				}
 			}
 		],

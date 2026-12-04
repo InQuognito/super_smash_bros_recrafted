@@ -1,7 +1,6 @@
 {
-	"texture_size": [32, 32],
 	"textures": {
-		"base": "ssbrc:fighter/lucario/projectile/close_combat"
+		"particle": "ssbrc:miscellaneous/empty"
 	},
 	"elements": [
 		{
@@ -174,7 +173,6 @@
 			}
 		},
 		{
-			"name": "bone",
 			"from": [5.95, -0.025, 2.55],
 			"to": [10.05, 4.05, 5.3],
 			"rotation": {"angle": 0, "axis": "y", "origin": [8, 2.01875, 5.3]},
@@ -188,7 +186,6 @@
 			}
 		},
 		{
-			"name": "bone",
 			"from": [5.7, -0.3, 3.95],
 			"to": [10.3, 4.35, 6.3],
 			"rotation": {"angle": 0, "axis": "y", "origin": [8, 2.01875, 5.3]},
@@ -202,7 +199,6 @@
 			}
 		},
 		{
-			"name": "bone",
 			"from": [5.55, -0.55, 3.5],
 			"to": [10.55, 4.6, 11.05],
 			"rotation": {"angle": 0, "axis": "y", "origin": [8, 2.01875, 5.3]},
@@ -240,64 +236,5 @@
 			"translation": [0, 6.5, 3.75],
 			"scale": [1.5, 1.5, 1.5]
 		}
-	},
-	"groups": [
-		{
-			"name": "group",
-			"origin": [8, 8, 8],
-			"color": 0,
-			"children": [
-				{
-					"name": "garra",
-					"origin": [8, 8, 8],
-					"color": 0,
-					"children": [
-						{
-							"name": "hand",
-							"origin": [8.055, 2.715, 1.95],
-							"color": 0,
-							"children": [
-								0,
-								1,
-								{
-									"name": "group",
-									"origin": [5.47419, 5.93484, 0.02202],
-									"color": 0,
-									"children": [2, 3, 4]
-								},
-								{
-									"name": "group",
-									"origin": [5.47419, 5.93484, 0.02202],
-									"color": 0,
-									"children": [5]
-								},
-								{
-									"name": "group",
-									"origin": [5.47419, 5.93484, 0.02202],
-									"color": 0,
-									"children": [6, 7]
-								},
-								{
-									"name": "group",
-									"origin": [6.9, 1.01, 2.305],
-									"color": 0,
-									"children": []
-								},
-								8,
-								{
-									"name": "group",
-									"origin": [8.05, 4.09733, 2.60689],
-									"color": 0,
-									"children": [9, 10, 11, 12]
-								}
-							]
-						},
-						13,
-						14,
-						15
-					]
-				}
-			]
-		}
-	]
+	}
 }

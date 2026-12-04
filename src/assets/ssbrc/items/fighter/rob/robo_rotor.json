@@ -9,6 +9,13 @@
 					"type": "minecraft:model",
 					"model": "minecraft:item/golden_sword"
 				}
+			},
+			{
+				"when": "ancient_minister",
+				"model": {
+					"type": "minecraft:model",
+					"model": "ssbrc:fighter/rob/item/robo_rotor/ancient_minister"
+				}
 			}
 		],
 		"fallback": {

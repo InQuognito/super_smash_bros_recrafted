@@ -1,6 +1,27 @@
 {
 	"model": {
-		"type": "minecraft:model",
-		"model": "ssbrc:fighter/lucario/projectile/close_combat"
-	}
+		"type": "minecraft:select",
+		"property": "minecraft:custom_model_data",
+		"cases": [
+			{
+				"when": "shiny",
+				"model": {
+					"type": "minecraft:model",
+					"model": "ssbrc:fighter/lucario/projectile/close_combat/shiny"
+				}
+			},
+			{
+				"when": "mirror",
+				"model": {
+					"type": "minecraft:model",
+					"model": "ssbrc:fighter/lucario/projectile/close_combat/mirror"
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "ssbrc:fighter/lucario/projectile/close_combat/default"
+		}
+	},
+	"hand_animation_on_swap": false
 }

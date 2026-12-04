@@ -15,3 +15,5 @@ $tellraw @s { \
 	translate: "ssbrc.fighter.villager.purchase.$(item)", \
 	color: "yellow", \
 }
+
+playsound ssbrc:fighter.villager.shop.purchase ui @s

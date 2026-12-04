@@ -1,1 +1,3 @@
 execute anchored eyes positioned ^ ^ ^.5 summon minecraft:marker run function ssbrc:game/entity/player/fighter/gooey/love_love_stick/init
+
+playsound ssbrc:fighter.gooey.love_love_stick player @a

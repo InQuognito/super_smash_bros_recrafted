@@ -1,3 +1,5 @@
+$function ssbrc:game/entity/player/fighter/$(fighter)/finality
+
 item modify entity @s armor.body { \
 	type: "minecraft:set_enchantments", \
 	enchantments: { \

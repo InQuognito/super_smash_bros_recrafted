@@ -1,0 +1,6 @@
+{
+	"parent": "ssbrc:fighter/lucario/projectile/force_palm/parent",
+	"textures": {
+		"effect": "ssbrc:fighter/lucario/projectile/force/default"
+	}
+}

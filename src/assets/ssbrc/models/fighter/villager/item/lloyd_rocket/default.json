@@ -1,0 +1,6 @@
+{
+	"parent": "ssbrc:fighter/villager/item/lloyd_rocket/parent",
+	"textures": {
+		"base": "ssbrc:fighter/villager/item/lloyd_rocket/default"
+	}
+}

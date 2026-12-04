@@ -99,3 +99,5 @@ dialog show @s { \
 		}, \
 	], \
 }
+
+playsound ssbrc:fighter.villager.shop.activate ui @s

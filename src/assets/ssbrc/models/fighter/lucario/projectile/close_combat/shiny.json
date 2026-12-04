@@ -1,0 +1,6 @@
+{
+	"parent": "ssbrc:fighter/lucario/projectile/close_combat/parent",
+	"textures": {
+		"base": "ssbrc:fighter/lucario/projectile/close_combat/shiny"
+	}
+}

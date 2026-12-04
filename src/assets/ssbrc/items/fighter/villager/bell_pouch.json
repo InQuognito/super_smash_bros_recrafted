@@ -1,7 +1,7 @@
 {
 	"model": {
 		"type": "minecraft:model",
-		"model": "minecraft:item/emerald"
+		"model": "ssbrc:fighter/villager/item/bell_pouch"
 	},
 	"hand_animation_on_swap": false
 }

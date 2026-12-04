@@ -21,6 +21,44 @@
 						"model": "ssbrc:fighter/toon_link/item/master_sword/gold/default"
 					}
 				}
+			},
+			{
+				"when": "pajamas",
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:component",
+					"predicate": "minecraft:custom_data",
+					"value": {
+						"spinning": "true"
+					},
+					"on_true": {
+						"type": "minecraft:model",
+						"model": "ssbrc:fighter/toon_link/item/master_sword/pajamas/spinning"
+					},
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "ssbrc:fighter/toon_link/item/master_sword/pajamas/default"
+					}
+				}
+			},
+			{
+				"when": "engineer",
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:component",
+					"predicate": "minecraft:custom_data",
+					"value": {
+						"spinning": "true"
+					},
+					"on_true": {
+						"type": "minecraft:model",
+						"model": "ssbrc:fighter/toon_link/item/master_sword/engineer/spinning"
+					},
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "ssbrc:fighter/toon_link/item/master_sword/engineer/default"
+					}
+				}
 			}
 		],
 		"fallback": {

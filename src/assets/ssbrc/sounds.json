@@ -939,6 +939,42 @@
 			}
 		]
 	},
+	"fighter.gooey.finality": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/gooey/finality",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
+	"fighter.gooey.inhale": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/gooey/inhale",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
+	"fighter.gooey.jump": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/gooey/jump",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
+	"fighter.gooey.love_love_stick": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/gooey/love_love_stick",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
 	"fighter.greninja.shadow_sneak.activate": {
 		"sounds": [
 			{
@@ -2994,6 +3030,42 @@
 		"sounds": [
 			{
 				"name": "ssbrc:fighter/toon_link/jump",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
+	"fighter.villager.shop.activate": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/villager/shop/activate",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
+	"fighter.villager.shop.deactivate": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/villager/shop/deactivate",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
+	"fighter.villager.shop.purchase": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/villager/shop/purchase",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
+	"fighter.villager.shop.refund": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/villager/shop/refund",
 				"stream": false,
 				"volume": 1.0
 			}

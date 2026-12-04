@@ -1,12 +1,10 @@
 {
 	"ambientocclusion": false,
 	"textures": {
-		"base": "ssbrc:fighter/lucario/projectile/palm",
-		"effect": "ssbrc:fighter/lucario/projectile/force"
+		"base": "ssbrc:fighter/lucario/projectile/palm"
 	},
 	"elements": [
 		{
-			"name": "new",
 			"from": [7.95, -15.9, 2],
 			"to": [7.95, 32, 14],
 			"rotation": {"angle": 0, "axis": "y", "origin": [5.95, -2.9, 3]},
@@ -20,7 +18,6 @@
 			}
 		},
 		{
-			"name": "new",
 			"from": [1.95, -15.9, 8],
 			"to": [13.95, 32, 8],
 			"rotation": {"angle": 0, "axis": "y", "origin": [7.95, 8.05, 8]},
@@ -34,7 +31,6 @@
 			}
 		},
 		{
-			"name": "outline",
 			"from": [15.25, -10.9, 9.35],
 			"to": [0.65, -16, 6.65],
 			"light_emission": 15,
@@ -49,7 +45,6 @@
 			}
 		},
 		{
-			"name": "outline",
 			"from": [14.25, -0.8, 9.35],
 			"to": [1.65, -10.9, 6.65],
 			"light_emission": 15,
@@ -64,7 +59,6 @@
 			}
 		},
 		{
-			"name": "outline",
 			"from": [9.3, -0.8, 14.3],
 			"to": [6.6, -10.9, 1.7],
 			"light_emission": 15,
@@ -79,7 +73,6 @@
 			}
 		},
 		{
-			"name": "outline",
 			"from": [9.3, 5.2, 13.3],
 			"to": [6.6, -0.8, 2.7],
 			"light_emission": 15,
@@ -94,7 +87,6 @@
 			}
 		},
 		{
-			"name": "outline",
 			"from": [13.25, 5.2, 9.35],
 			"to": [2.65, -0.8, 6.65],
 			"light_emission": 15,
@@ -109,7 +101,6 @@
 			}
 		},
 		{
-			"name": "outline",
 			"from": [12.25, 22.2, 9.35],
 			"to": [3.65, 5.2, 6.65],
 			"light_emission": 15,
@@ -124,7 +115,6 @@
 			}
 		},
 		{
-			"name": "outline",
 			"from": [9.3, 22.2, 12.3],
 			"to": [6.6, 5.2, 3.7],
 			"light_emission": 15,
@@ -139,7 +129,6 @@
 			}
 		},
 		{
-			"name": "outline",
 			"from": [11.25, 29.2, 9.35],
 			"to": [4.65, 22.2, 6.65],
 			"light_emission": 15,
@@ -154,7 +143,6 @@
 			}
 		},
 		{
-			"name": "outline",
 			"from": [10.25, 32, 9.35],
 			"to": [5.65, 29.2, 6.65],
 			"light_emission": 15,
@@ -169,7 +157,6 @@
 			}
 		},
 		{
-			"name": "outline",
 			"from": [9.3, 32, 10.3],
 			"to": [6.6, 29.2, 5.7],
 			"light_emission": 15,
@@ -184,7 +171,6 @@
 			}
 		},
 		{
-			"name": "outline",
 			"from": [9.3, 29.2, 11.3],
 			"to": [6.6, 22.2, 4.7],
 			"light_emission": 15,
@@ -199,7 +185,6 @@
 			}
 		},
 		{
-			"name": "outline",
 			"from": [9.3, -10.9, 15.3],
 			"to": [6.6, -16, 0.7],
 			"light_emission": 15,
