@@ -18,7 +18,7 @@ execute positioned 6 2 9 rotated 180 0 summon minecraft:item_display run functio
 execute positioned -6 2 9 rotated 180 0 summon minecraft:item_display run function ssbrc:game/pre_game/stage_select/featured/display/fixed with storage ssbrc:data stage.battlefield
 execute positioned -9 2 11 rotated 180 0 summon minecraft:item_display run function ssbrc:game/pre_game/stage_select/featured/display/fixed with storage ssbrc:data stage.big_battlefield
 
-summon minecraft:text_display 0 3 12 {Tags: ["stage_index"], text: [{text: "", color: "gold"},"✪ ", {translate: "ssbrc.stage_select.stage_index"}," ✪"], billboard: "center", alignment: "center"}
+summon minecraft:text_display 0 3 12 {Tags: ["stage_index"], text: [{text: "", color: "gold"}, "✪ ", {translate: "ssbrc.stage_select.stage_index"}, " ✪"], billboard: "center", alignment: "center"}
 
 execute store result score #players.playing temp if entity @a[predicate=ssbrc:ingame,team=!spectator]
 
@@ -28,4 +28,4 @@ scoreboard players set #game_stage temp 2
 scoreboard players set #countdown temp 30
 
 execute as @a[predicate=ssbrc:ingame] run function ssbrc:game/pre_game/stage_select/join
-spreadplayers ~ ~ 1 2 false @a[predicate=ssbrc:ingame]
+spreadplayers 0 0 1 1 under 2 false @a[predicate=ssbrc:ingame]

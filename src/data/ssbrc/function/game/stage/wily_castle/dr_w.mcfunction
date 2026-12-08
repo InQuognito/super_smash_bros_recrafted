@@ -4,4 +4,4 @@ item replace entity @s contents with minecraft:stick[minecraft:item_model="ssbrc
 
 teleport @s ~ ~ ~ ~ ~
 
-data merge entity @s {brightness:{sky:15,block:15}}
+data merge entity @s {brightness: {sky:15,block:15}}

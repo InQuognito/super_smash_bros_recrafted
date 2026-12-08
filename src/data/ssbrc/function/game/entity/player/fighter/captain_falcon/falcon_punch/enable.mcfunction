@@ -1,4 +1,4 @@
-title @s actionbar ["", {text: "\u25ae\u25ae\u25ae\u25ae\u25ae", color: "red"}, {text: "\u25ae\u25ae\u25ae\u25ae", color: "yellow"},"\u25ae", {text: "\u25ae\u25ae", color: "green"}, {text: "\u25ae\u25ae\u25ae\u25ae", color: "yellow"}, {text: "\u25ae\u25ae\u25ae\u25ae\u25ae", color: "red"}]
+title @s actionbar ["", {text: "\u25ae\u25ae\u25ae\u25ae\u25ae", color: "red"}, {text: "\u25ae\u25ae\u25ae\u25ae", color: "yellow"}, "\u25ae", {text: "\u25ae\u25ae", color: "green"}, {text: "\u25ae\u25ae\u25ae\u25ae", color: "yellow"}, {text: "\u25ae\u25ae\u25ae\u25ae\u25ae", color: "red"}]
 
 function ssbrc:game/item/modify { \
 	search_key: "item", \

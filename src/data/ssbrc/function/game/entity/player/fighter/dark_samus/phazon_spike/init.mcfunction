@@ -2,7 +2,7 @@ tag @s add phazon_spike
 
 item replace entity @s contents with minecraft:stick[minecraft:item_model="ssbrc:fighter/dark_samus/misc/phazon_spike"]
 
-data merge entity @s {brightness:{sky:14,block:14}}
+data merge entity @s {brightness: {sky:14,block:14}}
 
 scoreboard players operation @s id = #cache temp
 

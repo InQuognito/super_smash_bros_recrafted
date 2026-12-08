@@ -46,11 +46,11 @@ execute positioned -24 19 -2 rotated -90 0 run function ssbrc:game/stage/bowsers
 execute positioned -18 19 -24 rotated 0 0 run function ssbrc:game/stage/bowsers_castle/hazards/thwomp/close_long
 
 # Bowser Face - Red
-summon minecraft:item_display 0 .01 0 {Rotation: [-90f,0f], item: {id: "minecraft:stick", components: {"minecraft:item_model": "ssbrc:stage/bowsers_castle/bowser_face/red"}},transformation:[5f,0f,0f,0f,0f,5f,0f,0f,0f,0f,5f,0f,0f,0f,0f,1f],brightness:{sky:6,block:6}}
+summon minecraft:item_display 0 .01 0 {Rotation: [-90f,0f], item: {id: "minecraft:stick", components: {"minecraft:item_model": "ssbrc:stage/bowsers_castle/bowser_face/red"}},transformation:[5f,0f,0f,0f,0f,5f,0f,0f,0f,0f,5f,0f,0f,0f,0f,1f],brightness: {sky:6,block:6}}
 
 # Bowser Face - Black
-summon minecraft:item_display -54.99 9.5 23. {Rotation: [-90f,0f], item: {id: "minecraft:stick", components: {"minecraft:item_model": "ssbrc:stage/bowsers_castle/bowser_face/black"}},transformation:[2f,0f,0f,0f,0f,2f,0f,0f,0f,0f,2f,0f,0f,0f,0f,1f],brightness:{sky:6,block:6}}
-summon minecraft:item_display -54.99 9.5 -22. {Rotation: [-90f,0f], item: {id: "minecraft:stick", components: {"minecraft:item_model": "ssbrc:stage/bowsers_castle/bowser_face/black"}},transformation:[2f,0f,0f,0f,0f,2f,0f,0f,0f,0f,2f,0f,0f,0f,0f,1f],brightness:{sky:6,block:6}}
+summon minecraft:item_display -54.99 9.5 23. {Rotation: [-90f,0f], item: {id: "minecraft:stick", components: {"minecraft:item_model": "ssbrc:stage/bowsers_castle/bowser_face/black"}},transformation:[2f,0f,0f,0f,0f,2f,0f,0f,0f,0f,2f,0f,0f,0f,0f,1f],brightness: {sky:6,block:6}}
+summon minecraft:item_display -54.99 9.5 -22. {Rotation: [-90f,0f], item: {id: "minecraft:stick", components: {"minecraft:item_model": "ssbrc:stage/bowsers_castle/bowser_face/black"}},transformation:[2f,0f,0f,0f,0f,2f,0f,0f,0f,0f,2f,0f,0f,0f,0f,1f],brightness: {sky:6,block:6}}
 
 # Entities
 execute positioned -54.9 3 10.5 rotated 265 0 summon minecraft:armor_stand run function ssbrc:game/entity/_logic/init/type/player_model { \
