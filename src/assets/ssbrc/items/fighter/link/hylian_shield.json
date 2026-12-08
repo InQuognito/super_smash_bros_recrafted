@@ -1,0 +1,51 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:custom_model_data",
+		"cases": [
+			{
+				"when": "gold",
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "ssbrc:fighter/alucard/item/hylian_shield/gold"
+					},
+					"on_true": {
+						"type": "minecraft:model",
+						"model": "ssbrc:fighter/alucard/item/hylian_shield/gold"
+					}
+				}
+			},
+			{
+				"when": "dark_tunic",
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "ssbrc:fighter/alucard/item/hylian_shield/dark_tunic"
+					},
+					"on_true": {
+						"type": "minecraft:model",
+						"model": "ssbrc:fighter/alucard/item/hylian_shield/dark_tunic"
+					}
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:condition",
+			"property": "minecraft:using_item",
+			"on_false": {
+				"type": "minecraft:model",
+				"model": "ssbrc:fighter/alucard/item/hylian_shield/default"
+			},
+			"on_true": {
+				"type": "minecraft:model",
+				"model": "ssbrc:fighter/alucard/item/hylian_shield/default"
+			}
+		}
+	},
+	"hand_animation_on_swap": false
+}

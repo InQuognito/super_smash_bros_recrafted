@@ -28,3 +28,4 @@ scoreboard players set #game_stage temp 2
 scoreboard players set #countdown temp 30
 
 execute as @a[predicate=ssbrc:ingame] run function ssbrc:game/pre_game/stage_select/join
+spreadplayers ~ ~ 1 2 false @a[predicate=ssbrc:ingame]
