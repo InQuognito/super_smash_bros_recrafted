@@ -11,9 +11,7 @@ scoreboard players set @s points 0
 $scoreboard players display name @s points "Team $(team)"
 
 $data merge entity @s { \
-	block_state: { \
-		Name: "minecraft:$(color)_banner", \
-	}, \
+	block_state: "minecraft:$(color)_banner", \
 	transformation: { \
 		translation: [-.5f, 0f, -.5f], \
 	}, \
