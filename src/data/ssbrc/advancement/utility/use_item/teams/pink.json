@@ -21,7 +21,7 @@
 				"item": {
 					"predicates": {
 						"minecraft:custom_data": {
-							"team": "pink"
+							"item": "pink_team"
 						}
 					}
 				}

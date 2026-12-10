@@ -1,12 +1,8 @@
-$item replace entity @s hotbar.1 with minecraft:stick[ \
-	minecraft:item_name = { \
-		translate: "ssbrc.team.$(team)", \
-		color: "$(color)", \
-		bold: true, \
-	}, \
-	minecraft:item_model = "ssbrc:ui/team_flag/$(team)", \
-	minecraft:custom_data = { \
-		team: "$(team)", \
-		group: "team_flag", \
-	}, \
-]
+$function ssbrc:game/item/init/type/generic { \
+	item: "$(team)_team", \
+	slot: "hotbar.1", \
+	name: "ssbrc.team.$(team)", \
+	color: "$(color)", \
+	cooldown: 1, \
+	cooldown_group: "team_flag", \
+}
