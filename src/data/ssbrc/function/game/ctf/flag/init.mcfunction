@@ -1,6 +1,6 @@
 tag @s add flag
 
-rotate @s facing 0 ~ 0
+rotate @s facing ^ ^ ^-1
 
 $team join team$(team)
 $scoreboard players set @s team $(team)
