@@ -8,8 +8,6 @@ execute as @e[type=#ssbrc:entity,tag=!intangible] at @s run function ssbrc:game/
 
 execute as @e[type=minecraft:item,nbt={Item: {components: {"minecraft:custom_data": {group: "item"}}}}] run function ssbrc:game/smash_item/_logic/tick
 
-execute if data storage ssbrc:data option{game_mode: "ctf"} as @e[type=minecraft:block_display,tag=flag] at @s run function ssbrc:game/ctf/flag/tick
-
 kill @e[type=#minecraft:arrows,nbt={inGround: true}]
 
 execute as @e[type=minecraft:marker,tag=ssbrc.vfx] at @s run function ssbrc:game/vfx/markers/tick

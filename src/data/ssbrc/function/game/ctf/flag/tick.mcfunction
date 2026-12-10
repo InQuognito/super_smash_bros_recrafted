@@ -4,6 +4,6 @@ scoreboard players remove @s[scores={temp=1..}] temp 1
 
 scoreboard players operation #cache temp = @s temp
 scoreboard players operation #cache temp %= #20 const
-execute if score #cache temp matches 0 run function ssbrc:game/ctf/flag/timer/update
+execute if score #cache temp matches 0 run function ssbrc:game/ctf/flag/timer
 
 execute if score @s temp matches 1 run function ssbrc:game/ctf/flag/return
