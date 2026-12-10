@@ -4,6 +4,8 @@ execute store result score @s motion_x run data get entity @s Motion[0] 10000
 execute store result score @s motion_y run data get entity @s Motion[1] 10000
 execute store result score @s motion_z run data get entity @s Motion[2] 10000
 
+execute if data storage ssbrc:data option{game_mode: "ctf"} run function ssbrc:game/ctf/fighter/tick
+
 # Crawl
 execute positioned ~ ~.601 ~ unless entity @s[dx=0] unless predicate ssbrc:flag/flying run function ssbrc:game/entity/player/fighter/_logic/crawl
 
