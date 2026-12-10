@@ -7,7 +7,8 @@ data merge entity @s { \
 	CustomNameVisible: false, \
 }
 
-execute at @n[type=minecraft:marker,tag=flag_anchor,predicate=ssbrc:team_match] run teleport @s ~ ~ ~ ~ ~
-rotate @s facing 0 ~ 0
+scoreboard players operation #team temp = @s team
+execute at @n[type=minecraft:marker,tag=flag_anchor,predicate=ssbrc:team_match] run teleport @s ~ ~ ~ facing 0 ~ 0
+rotate @s facing ^ ^ ^-1
 
 scoreboard players add @s cooldown 20
