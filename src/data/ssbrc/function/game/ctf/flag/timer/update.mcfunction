@@ -1,9 +1,9 @@
-scoreboard players operation seconds temp = @s temp
-scoreboard players operation seconds temp /= #20 const
+scoreboard players operation #cache temp = @s temp
+scoreboard players operation #cache temp /= #20 const
 
-execute on passengers run data modify entity @s text set value { \
+data modify entity @s CustomName set value { \
 	score: { \
-		name: "seconds", \
+		name: "#cache", \
 		objective: "temp", \
 	}, \
 	color: "yellow", \

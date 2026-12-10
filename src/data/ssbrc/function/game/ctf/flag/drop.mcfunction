@@ -1,9 +1,13 @@
 function ssbrc:game/ctf/flag/unlink
 
-data modify entity @s data.state set value "dropped"
-scoreboard players set @s temp 200
+data merge entity @s { \
+	data: { \
+		state: "dropped", \
+	}, \
+	CustomNameVisible: true, \
+}
 
-execute summon minecraft:text_display run function ssbrc:game/ctf/flag/timer/init
+scoreboard players set @s temp 200
 
 tellraw @a[predicate=ssbrc:ingame] { \
 	text: "A player has dropped the flag!", \
