@@ -1,4 +1,4 @@
-scoreboard players set ctf.flag_capture temp 1
+scoreboard players set #ctf.flag_capture temp 1
 
 function ssbrc:game/ctf/flag/reset
 
