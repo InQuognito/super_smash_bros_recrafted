@@ -1,3 +1,1 @@
-function ssbrc:game/entity/beat/commands/entity/reset
-
-tag @s add recall
+data modify entity @s data.command set value "recall"
