@@ -18,4 +18,4 @@ scoreboard players add @s cooldown 0
 
 effect give @s minecraft:invisibility infinite 0 true
 function ssbrc:game/entity/beat/init/model
-ride @n[type=minecraft:item_display,tag=ssbrc.game.fighter.mega_man.beat_call.rig.root,distance=...01] mount @s
+ride @n[type=minecraft:item_display,tag=aj.global.root,distance=...01] mount @s
