@@ -1,6 +1,6 @@
 tag @s add metal_blade
 
-item replace entity @s armor.head with minecraft:stick[ \
+item replace entity @s contents with minecraft:stick[ \
 	minecraft:item_model = "ssbrc:fighter/mega_man/metal_blade", \
 ]
 $function ssbrc:game/entity/_logic/init/type/projectile/model/skin {skin: "$(skin)"}
