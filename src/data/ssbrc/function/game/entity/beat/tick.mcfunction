@@ -11,11 +11,11 @@ execute if score #percent temp matches ..10 run particle minecraft:small_flame ~
 
 scoreboard players add @s rotation 4
 scoreboard players set @s[scores={rotation=360..}] rotation 0
-execute store result storage ssbrc:temp cache.rotation.value int 1 run scoreboard players get @s rotation
+execute store result storage ssbrc:temp cache.rotation int 1 run scoreboard players get @s rotation
 
 scoreboard players remove @s[scores={cooldown=1..}] cooldown 1
 
 execute if entity @e[type=minecraft:marker,tag=electric_terrain,distance=..12] run return run function ssbrc:game/entity/beat/electric_terrain
-function ssbrc:game/entity/beat/move with storage ssbrc:temp cache.rotation
+function ssbrc:game/entity/beat/move with storage ssbrc:temp cache
 
 execute if entity @s[tag=attack,scores={cooldown=..0}] run function ssbrc:game/entity/beat/hit
