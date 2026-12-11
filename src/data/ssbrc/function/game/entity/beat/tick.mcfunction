@@ -16,6 +16,6 @@ execute store result storage ssbrc:temp cache.rotation.value int 1 run scoreboar
 scoreboard players remove @s[scores={cooldown=1..}] cooldown 1
 
 execute if entity @e[type=minecraft:marker,tag=electric_terrain,distance=..12] run return run function ssbrc:game/entity/beat/electric_terrain
-function ssbrc:game/entity/beat/move with storage ssbrc:temp cache
+function ssbrc:game/entity/beat/move with storage ssbrc:temp cache.rotation
 
 execute if entity @s[tag=attack,scores={cooldown=..0}] run function ssbrc:game/entity/beat/hit
