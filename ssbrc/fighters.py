@@ -1491,25 +1491,16 @@ fighters = {
 		],
 		'items': {
 			'bite': {
-				'type': 'weapon',
+				'type': 'hybrid',
 				'stats': {
 					'attack_damage': 70,
-					'attack_speed': 1.5
-				},
-				'default': {
-					'name': 'ssbrc.fighter.pokemon_trainer.bite',
-					'color': 'dark_gray'
-				}
-			},
-			'water_gun': {
-				'type': 'ability',
-				'stats': {
+					'attack_speed': 1.5,
 					'cooldown_group': 'pokemon_trainer/water_gun',
 					'cooldown': 2
 				},
 				'default': {
-					'name': 'ssbrc.fighter.pokemon_trainer.water_gun',
-					'color': 'blue'
+					'name': 'ssbrc.fighter.pokemon_trainer.bite',
+					'color': 'dark_gray'
 				}
 			},
 			'knock_off': {
