@@ -1,5 +1,3 @@
-advancement revoke @s only ssbrc:utility/use_item/fighter/sora/spell/switch/thunder
-
 function ssbrc:game/entity/player/fighter/sora/spell_switch/display/start {slot: "weapon.mainhand",spell:"thunda",spell_color: "yellow"}
 
 execute unless score #wisdom_form temp matches 1 run item modify entity @s weapon.mainhand { \
