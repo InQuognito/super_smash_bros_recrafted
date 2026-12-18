@@ -949,6 +949,24 @@ fighters = {
 					'color': 'white'
 				}
 			},
+			'sword_offhand': {
+				'type': 'weapon',
+				'stats': {
+					'attack_damage': 80,
+					'attack_speed': 1.3
+				},
+				'default': {
+					'name': 'null',
+					'color': 'dark_gray'
+				},
+				'gold': {
+					'color': 'gold'
+				},
+				'wind_waker': {
+					'name': 'ssbrc.fighter.ganondorf.sword.wind_waker_offhand',
+					'color': 'white'
+				}
+			},
 			'dead_mans_volley': {
 				'type': 'ability',
 				'stats': {

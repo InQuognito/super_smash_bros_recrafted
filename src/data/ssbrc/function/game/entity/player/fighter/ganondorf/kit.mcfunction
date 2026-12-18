@@ -1,6 +1,6 @@
 function ssbrc:game/item/init/slot {item: "sword", slot: "hotbar.0", class: "weapon", type: "default"}
 
-execute if items entity @s armor.body *[minecraft:custom_data~{temp: {fighter: {skin: "wind_waker"}}}] run function ssbrc:game/entity/player/fighter/ganondorf/item/sword/offhand
+execute if items entity @s armor.body *[minecraft:custom_data~{temp: {fighter: {skin: "wind_waker"}}}] run function ssbrc:game/item/init/slot {item: "sword_offhand", slot: "weapon.offhand", class: "weapon", type: "default"}
 
 function ssbrc:game/item/init/slot {item: "dead_mans_volley", slot: "hotbar.1", class: "default", type: "default"}
 
