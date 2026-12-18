@@ -1,4 +1,4 @@
-execute on origin unless predicate ssbrc:cooldown/universal run scoreboard players set #abort temp 1
+execute on origin run function ssbrc:game/entity/player/fighter/pit/palutena_bow/check
 execute if score #abort temp matches 1 run return run kill @s
 
 tag @s add palutena_bow
