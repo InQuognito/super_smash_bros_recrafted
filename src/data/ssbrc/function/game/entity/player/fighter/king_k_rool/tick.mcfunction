@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 # Adaptive Armor
 execute if entity @s[tag=adaptive_armor,scores={absorption=..0}] run function ssbrc:game/entity/player/fighter/king_k_rool/adaptive_armor/shatter

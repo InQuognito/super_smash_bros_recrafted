@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 execute as @e[type=minecraft:bee,predicate=ssbrc:owner] if data entity @s data{id: "yar_drone"} at @s run function ssbrc:game/entity/yar_drone/commands/recall/drone
 

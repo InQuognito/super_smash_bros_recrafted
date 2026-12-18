@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 # Persona Awakening
 execute if score @s duration.1 matches 1.. run function ssbrc:game/entity/player/fighter/joker/persona_awakening/tick

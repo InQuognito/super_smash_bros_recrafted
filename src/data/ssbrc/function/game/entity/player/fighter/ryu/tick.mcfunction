@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 # Tatsumaki Senpukyaku
 scoreboard players add @s[predicate=ssbrc:flag/sneaking] charge.2 1

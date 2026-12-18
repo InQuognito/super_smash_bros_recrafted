@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 # Super Jump
 function ssbrc:game/entity/player/fighter/_logic/jump/super_jump/tick

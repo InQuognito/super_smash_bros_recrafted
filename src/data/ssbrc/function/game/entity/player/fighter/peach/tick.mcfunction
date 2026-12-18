@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 # Tennis Racket
 execute if score @s duration.1 matches 1.. anchored eyes positioned ^ ^ ^1 as @e[type=#ssbrc:projectile,predicate=!ssbrc:owner,predicate=!ssbrc:exceptions/reflect,distance=..1] at @s run function ssbrc:game/entity/player/fighter/peach/reflect/check

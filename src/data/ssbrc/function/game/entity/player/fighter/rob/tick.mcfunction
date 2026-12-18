@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 # Robo Beam
 execute if score @s charge.1 matches ..199 run function ssbrc:game/entity/player/fighter/rob/robo_beam/charge

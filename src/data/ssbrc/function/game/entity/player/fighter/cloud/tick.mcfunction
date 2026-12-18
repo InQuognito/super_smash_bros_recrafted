@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 # Cross Slash
 execute if score @s duration.1 matches 1.. anchored eyes rotated ~ 0 positioned ^ ^-.75 ^1 run function ssbrc:game/entity/player/fighter/cloud/buster_sword/cross_slash/tick

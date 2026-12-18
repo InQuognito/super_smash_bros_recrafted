@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 # Shovel Drop
 execute if items entity @s weapon.mainhand *[minecraft:custom_data~{item: "shovel_blade", shovel_drop: "true"}] run function ssbrc:game/entity/player/fighter/shovel_knight/shovel_drop/tick

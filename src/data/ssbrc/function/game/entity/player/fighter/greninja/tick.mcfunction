@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 # Water Shuriken
 execute store result score #cache temp run clear @s *[minecraft:custom_data~{item: "water_shuriken"}] 0

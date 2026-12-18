@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 # Reflector
 execute if score @s duration.2 matches 1.. anchored eyes positioned ^ ^ ^2 as @e[type=#ssbrc:projectile,predicate=!ssbrc:owner,predicate=!ssbrc:exceptions/reflect,distance=..2] at @s run function ssbrc:game/entity/player/fighter/fox/reflector/check

@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 # Chaos Spear
 execute if score @s charge.1 matches 1.. anchored eyes positioned ^ ^ ^ run function ssbrc:game/entity/player/fighter/shadow/chaos_spear/charge

@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 # Ray Blaster
 scoreboard players remove @s[scores={charge.2=1..}] charge.2 3

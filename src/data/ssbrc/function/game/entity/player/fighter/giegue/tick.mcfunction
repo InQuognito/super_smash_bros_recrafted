@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 # PK Beam
 execute if score @s charge.1 matches 1.. anchored eyes positioned ^ ^ ^.5 run function ssbrc:game/entity/player/fighter/giegue/pk_beam/charge

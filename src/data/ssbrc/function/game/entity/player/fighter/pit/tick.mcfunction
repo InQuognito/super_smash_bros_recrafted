@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 # Guardian Orbitars
 execute if items entity @s[tag=!guardian_orbitars,scores={silenced=..0,cooldown.2=..0},predicate=ssbrc:flag/sneaking] weapon.mainhand *[minecraft:custom_data~{item: "palutena_bow"}] positioned ~ ~.75 ~ rotated ~ 0 run function ssbrc:game/entity/player/fighter/pit/guardian_orbitars/activate

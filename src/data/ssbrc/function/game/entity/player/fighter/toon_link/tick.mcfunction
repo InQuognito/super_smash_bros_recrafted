@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 # Master Sword
 execute if score @s charge.1 matches 1.. run function ssbrc:game/entity/player/fighter/toon_link/sword_spin/charge

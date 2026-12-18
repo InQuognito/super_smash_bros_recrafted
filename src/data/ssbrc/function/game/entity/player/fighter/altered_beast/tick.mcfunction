@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 # Spirit Gauge
 scoreboard players operation @s[predicate=ssbrc:fighter/altered_beast/charge_spirit] resource += #altered_beast.spirit.recharge_rate const

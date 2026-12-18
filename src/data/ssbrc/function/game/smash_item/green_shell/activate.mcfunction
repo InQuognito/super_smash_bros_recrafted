@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 execute anchored eyes rotated ~ 0 positioned ^ ^ ^.5 summon minecraft:marker run function ssbrc:game/smash_item/green_shell/init/marker
 

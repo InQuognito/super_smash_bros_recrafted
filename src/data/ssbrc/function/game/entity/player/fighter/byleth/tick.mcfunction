@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 execute if entity @s[tag=golden_deer,scores={charge.3=1..}] run function ssbrc:game/entity/player/fighter/byleth/golden_deer/brave_bow/tick
 

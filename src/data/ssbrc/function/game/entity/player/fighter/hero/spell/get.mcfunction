@@ -1,6 +1,6 @@
 advancement revoke @s only ssbrc:utility/use_item/fighter/hero/spell
 
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 function ssbrc:game/entity/player/fighter/hero/spell/data
 

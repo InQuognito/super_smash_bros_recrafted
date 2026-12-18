@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 # Health
 execute if score @s health matches ..60 run function ssbrc:game/entity/player/fighter/sora/low_health_alert/check

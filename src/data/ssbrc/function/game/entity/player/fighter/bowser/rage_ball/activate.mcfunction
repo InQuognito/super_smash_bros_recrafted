@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 scoreboard players operation @s charge.1 -= #bowser.rage_ball const
 function ssbrc:game/entity/player/fighter/bowser/fire_breath/update

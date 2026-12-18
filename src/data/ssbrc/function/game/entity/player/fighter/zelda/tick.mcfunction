@@ -1,4 +1,4 @@
-function ssbrc:game/entity/player/fighter/_logic/ability/init
+scoreboard players operation #id_to_match temp = @s id
 
 # Dungeon Items
 execute if items entity @s[scores={fuse=1..}] container.* *[minecraft:custom_data~{item: "zelda_bomb"}] run function ssbrc:game/entity/player/fighter/zelda/zelda_bomb/fuse_tick
