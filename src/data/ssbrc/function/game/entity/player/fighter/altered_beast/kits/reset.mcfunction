@@ -1,6 +1,3 @@
-advancement revoke @s only ssbrc:utility/use_item/fighter/altered_beast/spirit_orb/transform
-advancement revoke @s only ssbrc:utility/use_item/fighter/altered_beast/spirit_orb/revert
-
 tag @s remove altered_beast.is_beast
 
 tag @s remove feral_instincts

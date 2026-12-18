@@ -1,0 +1,21 @@
+{
+	"model": {
+		"type": "minecraft:composite",
+		"models": [
+			{
+				"type": "minecraft:model",
+				"model": "ssbrc:misc/team_flag/post"
+			},
+			{
+				"type": "minecraft:model",
+				"model": "ssbrc:misc/team_flag/flag",
+				"tints": [
+					{
+						"type": "minecraft:team",
+						"default": 16777215
+					}
+				]
+			}
+		]
+	}
+}

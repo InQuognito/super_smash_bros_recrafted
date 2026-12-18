@@ -3222,7 +3222,7 @@ fighters = {
 				'group': 'mega_buster',
 				'type': 'custom_swing',
 				'stats': {
-					'max_damage': 5,
+					'max_damage': 6,
 					'attack_damage': 60,
 					'attack_speed': 1.5,
 					'max_reach': 1.5,

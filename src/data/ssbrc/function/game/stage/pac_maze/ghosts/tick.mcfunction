@@ -2,7 +2,7 @@ execute if data entity @s data{state:"active"} run function ssbrc:game/stage/pac
 
 execute if data entity @s data{state:"dead"} run function ssbrc:game/stage/pac_maze/ghosts/states/dead/tick
 
-execute if score power_pellet temp matches 1 run function ssbrc:game/stage/pac_maze/ghosts/states/retreating/deactivate
+execute if score #power_pellet temp matches 1 run function ssbrc:game/stage/pac_maze/ghosts/states/retreating/deactivate
 
 execute if entity @s[tag=blinky,scores={cooldown=1}] run function ssbrc:game/stage/pac_maze/ghosts/release/activate {name: "blinky", color: "red"}
 execute if entity @s[tag=clyde,scores={cooldown=1}] run function ssbrc:game/stage/pac_maze/ghosts/release/activate {name: "clyde", color: "gold"}

@@ -4,24 +4,10 @@
 		"requirement": {
 			"trigger": "minecraft:using_item",
 			"conditions": {
-				"player": {
-					"type": "minecraft:all_of",
-					"terms": [
-						{
-							"type": "minecraft:entity_scores",
-							"entity": "this",
-							"scores": {
-								"cooldown": {
-									"max": 0
-								}
-							}
-						}
-					]
-				},
 				"item": {
 					"predicates": {
 						"minecraft:custom_data": {
-							"item": "aqua_team"
+							"item": "team_flag"
 						}
 					}
 				}
@@ -29,6 +15,6 @@
 		}
 	},
 	"rewards": {
-		"function": "ssbrc:game/team/join/red"
+		"function": "ssbrc:game/team/switch"
 	}
 }
