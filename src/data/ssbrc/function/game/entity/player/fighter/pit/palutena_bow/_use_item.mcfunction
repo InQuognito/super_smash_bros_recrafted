@@ -2,7 +2,6 @@ execute unless score @s charge matches 1 run return fail
 
 playsound ssbrc:fighter.pit.palutena_bow.charge player @a
 
-item replace entity @s weapon.offhand with minecraft:air
-function ssbrc:game/item/data/set {item: "palutena_bow", flag_key: "split", flag_value: "false"}
+execute unless items entity @s weapon.offhand *[minecraft:custom_data~{item: "palutena_bow"}] run return fail
 
-tag @s remove palutena_bow.split
+item replace entity @s weapon.offhand with minecraft:air

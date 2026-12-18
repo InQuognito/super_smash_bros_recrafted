@@ -1,9 +1,7 @@
-tag @s add palutena_bow.split
+advancement revoke @s only ssbrc:utility/flag/hurt_player/custom/palutena_bow
+
+execute if items entity @s weapon.offhand *[minecraft:custom_data~{item: "palutena_bow"}] run return fail
 
 function ssbrc:game/item/init/slot {item: "palutena_bow", slot: "weapon.offhand", class: "weapon", type: "hybrid_bow"}
-function ssbrc:game/item/data/set {item: "palutena_bow", flag_key: "split", flag_value: "true"}
-function ssbrc:game/item/data/set {item: "palutena_bow", flag_key: "split", flag_value: "true"}
 
 playsound ssbrc:fighter.pit.palutena_bow.split player @a
-
-advancement revoke @s only ssbrc:utility/flag/hurt_player/custom/palutena_bow

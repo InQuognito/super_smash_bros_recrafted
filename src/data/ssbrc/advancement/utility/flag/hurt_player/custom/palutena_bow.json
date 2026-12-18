@@ -8,20 +8,6 @@
 					"type": "minecraft:all_of",
 					"terms": [
 						{
-							"type": "minecraft:inverted",
-							"term": {
-								"type": "minecraft:entity_properties",
-								"entity": "this",
-								"predicate": {
-									"entity_tags": {
-										"all_of": [
-											"palutena_bow.split"
-										]
-									}
-								}
-							}
-						},
-						{
 							"type": "minecraft:entity_properties",
 							"entity": "this",
 							"predicate": {

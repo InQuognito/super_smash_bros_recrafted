@@ -77,10 +77,8 @@ tag @s remove no_float
 
 # Pit
 tag @s remove guardian_orbitars
-tag @s remove palutena_bow.split
 
 # Pokémon Trainer
-function ssbrc:game/entity/player/fighter/pokemon_trainer/kits/reset
 function ssbrc:game/entity/player/fighter/pokemon_trainer/leech_seed/reset
 
 # Raiden
