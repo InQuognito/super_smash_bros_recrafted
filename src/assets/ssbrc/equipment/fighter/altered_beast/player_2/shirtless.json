@@ -1,7 +1,7 @@
 {
 	"layers": {
 		"humanoid": [
-			{ "texture": "ssbrc:fighter/altered_beast/player_2/shirtless" }
+			{ "texture": "ssbrc:fighter/altered_beast/player_2/centurion" }
 		],
 		"humanoid_leggings": [
 			{ "texture": "ssbrc:fighter/altered_beast/player_2/shirtless" }
