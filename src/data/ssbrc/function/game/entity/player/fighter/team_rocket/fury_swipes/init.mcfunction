@@ -11,7 +11,7 @@ execute store result entity @s Rotation[1] float 1 run scoreboard players get #r
 scoreboard players set #n temp 15
 execute rotated as @s positioned ^ ^ ^-.75 run function ssbrc:game/entity/player/fighter/team_rocket/fury_swipes/loop
 
-execute if score #n temp matches 2.. run function ssbrc:game/entity/player/fighter/team_rocket/fury_swipes/activate/default
-execute if score #n temp matches 1 run function ssbrc:game/entity/player/fighter/team_rocket/fury_swipes/activate/final
+execute if score #i temp matches 2.. run function ssbrc:game/entity/player/fighter/team_rocket/fury_swipes/activate/default
+execute if score #i temp matches 1 run function ssbrc:game/entity/player/fighter/team_rocket/fury_swipes/activate/final
 
 kill @s
