@@ -1,3 +1,5 @@
+execute if predicate ssbrc:flag/grounded run return run function ssbrc:game/entity/player/fighter/terry/power_wave/air/activate
+
 execute rotated ~ 0 positioned ^ ^ ^1 summon minecraft:marker run function ssbrc:game/entity/player/fighter/terry/power_wave/init
 
-playsound ssbrc:fighter.cloud.blade_beam.activate player @a
+playsound ssbrc:fighter.terry.power_wave.activate.default player @a

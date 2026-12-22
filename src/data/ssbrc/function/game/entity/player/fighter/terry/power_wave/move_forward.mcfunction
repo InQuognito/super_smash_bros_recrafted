@@ -1,8 +1,8 @@
-particle minecraft:dust_color_transition{from_color: [.3,1,.4], to_color: [.6,1,.7],scale:.75} ^ ^ ^1 .05 .1 .05 0 10 force @a
-particle minecraft:dust_color_transition{from_color: [.3,1,.4], to_color: [.6,1,.7],scale:.75} ^ ^.4 ^.75 .05 .1 .05 0 10 force @a
-particle minecraft:dust_color_transition{from_color: [.3,1,.4], to_color: [.6,1,.7],scale:.75} ^ ^.8 ^.5 .05 .1 .05 0 10 force @a
-particle minecraft:dust_color_transition{from_color: [.3,1,.4], to_color: [.6,1,.7],scale:.75} ^ ^1.2 ^.25 .05 .1 .05 0 10 force @a
-particle minecraft:dust_color_transition{from_color: [.3,1,.4], to_color: [.6,1,.7],scale:.75} ^ ^1.6 ^ .05 .1 .05 0 10 force @a
+particle minecraft:lava ^ ^ ^1 0 0 0 0 1 force @a
+particle minecraft:small_flame ^ ^.4 ^.75 .05 .1 .05 0 5 normal @a
+particle minecraft:small_flame ^ ^.8 ^.5 .05 .1 .05 0 5 normal @a
+particle minecraft:small_flame ^ ^1.2 ^.25 .05 .1 .05 0 5 normal @a
+particle minecraft:small_flame ^ ^1.6 ^ .05 .1 .05 0 5 normal @a
 
 execute unless block ~ ~.5 ~ #ssbrc:passthrough run kill @s
 

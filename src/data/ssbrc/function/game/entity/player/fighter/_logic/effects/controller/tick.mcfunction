@@ -3,6 +3,8 @@ tag @s remove struggle
 
 execute if entity @s[tag=controller.front] run return run teleport @s ^ ^ ^1
 
+execute if entity @s[tag=controller.above] run return run teleport @s ^ ^1 ^1
+
 execute if entity @s[tag=controller.back] run return run teleport @s ^ ^ ^-.5
 
 teleport @s ~ ~ ~

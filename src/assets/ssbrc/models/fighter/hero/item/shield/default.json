@@ -1,6 +1,1 @@
-{
-	"parent": "ssbrc:fighter/hero/item/shield/parent",
-	"textures": {
-		"base": "ssbrc:fighter/hero/item/shield/default"
-	}
-}
+{"parent":"ssbrc:fighter/hero/item/shield/parent","textures":{"base":"ssbrc:fighter/hero/item/shield/default"}}
