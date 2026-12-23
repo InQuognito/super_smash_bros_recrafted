@@ -1,6 +1,7 @@
 execute if score @s cooldown.1 matches 1.. run return fail
 execute unless predicate ssbrc:flag/sneaking run return fail
 
+scoreboard players set @s duration.1 10
 function ssbrc:game/item/cooldown/set/const {type: 1, value: 40}
 
 playsound ssbrc:fighter.terry.burning_knuckle player @a
