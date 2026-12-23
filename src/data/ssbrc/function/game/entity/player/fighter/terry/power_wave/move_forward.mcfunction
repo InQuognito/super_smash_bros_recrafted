@@ -1,9 +1,8 @@
 particle minecraft:lava ^ ^ ^ 0 0 0 0 1 normal @a
-particle minecraft:electric_spark ^ ^ ^ .1 .1 .1 .5 5 normal @a
-particle minecraft:dust_color_transition{from_color: [1, .75, 0], to_color: [1, 1, 0], scale: 1} ^ ^.4 ^-.25 .05 .1 .05 0 1 force @a
-particle minecraft:dust_color_transition{from_color: [1, .75, 0], to_color: [1, 1, 0], scale: 1} ^ ^.8 ^-.5 .05 .1 .05 0 1 force @a
-particle minecraft:dust_color_transition{from_color: [1, .75, 0], to_color: [1, 1, 0], scale: 1} ^ ^1.2 ^-.75 .05 .1 .05 0 1 force @a
-particle minecraft:dust_color_transition{from_color: [1, .75, 0], to_color: [1, 1, 0], scale: 1} ^ ^1.6 ^-1 .05 .1 .05 0 1 force @a
+particle minecraft:electric_spark ^ ^.5 ^ .1 .25 .1 .5 5 normal @a
+particle minecraft:dust_color_transition{from_color: [1, .5, 0], to_color: [1, .75, 0], scale: 1} ^ ^.4 ^-.25 .1 .2 .1 0 2 force @a
+particle minecraft:dust_color_transition{from_color: [1, .5, 0], to_color: [1, 1, 0], scale: 1} ^ ^.8 ^-.5 .1 .2 .1 0 2 force @a
+particle minecraft:dust_color_transition{from_color: [1, .75, 0], to_color: [1, 1, 0], scale: 1} ^ ^1.2 ^-.75 .1 .2 .1 0 2 force @a
 
 execute unless block ~ ~.5 ~ #ssbrc:passthrough run kill @s
 
