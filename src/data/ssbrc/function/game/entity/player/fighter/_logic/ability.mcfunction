@@ -152,7 +152,6 @@ execute if entity @s[tag=chaos_blast] run return run function ssbrc:game/entity/
 # Shovel Knight
 execute if entity @s[tag=chaos_sphere] run return run function ssbrc:game/entity/player/fighter/shovel_knight/chaos_sphere/tick
 execute if entity @s[tag=flare_wand] run return run function ssbrc:game/entity/player/fighter/shovel_knight/flare_wand/tick
-execute if entity @s[tag=propeller_dagger] run return run function ssbrc:game/entity/player/fighter/shovel_knight/propeller_dagger/tick
 execute if entity @s[tag=throwing_anchor] run return run function ssbrc:game/entity/player/fighter/shovel_knight/throwing_anchor/tick
 execute if entity @s[tag=war_horn] run return run function ssbrc:game/entity/player/fighter/shovel_knight/war_horn/tick
 
@@ -176,6 +175,10 @@ execute if entity @s[tag=acid] run return run function ssbrc:game/entity/player/
 execute if entity @s[tag=smog] run return run function ssbrc:game/entity/weezing/smog/tick
 execute if entity @s[tag=payday] run return run function ssbrc:game/entity/player/fighter/team_rocket/payday/tick
 execute if entity @s[tag=payday.projectile] run return run function ssbrc:game/entity/player/fighter/team_rocket/payday/projectile/tick
+
+# Terry
+execute if entity @s[tag=power_wave] run return run function ssbrc:game/entity/player/fighter/terry/power_wave/tick
+execute if entity @s[tag=rising_tackle] run return run function ssbrc:game/entity/player/fighter/terry/rising_tackle/tick
 
 # Toon Link
 execute if entity @s[tag=toon_link_boomerang] run return run function ssbrc:game/entity/player/fighter/toon_link/toon_link_boomerang/tick
