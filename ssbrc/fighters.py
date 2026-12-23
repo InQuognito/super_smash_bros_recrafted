@@ -4039,7 +4039,7 @@ fighters = {
 			'default'
 		],
 		'items': {
-			'power_wave': {
+			'terry_punch': {
 				'type': 'hybrid',
 				'stats': {
 					'attack_damage': 45,
@@ -4048,7 +4048,7 @@ fighters = {
 					'cooldown': 1.5
 				},
 				'default': {
-					'name': 'ssbrc.fighter.terry.power_wave',
+					'name': 'ssbrc.fighter.terry.terry_punch',
 					'color': 'red'
 				},
 				'gold': {
