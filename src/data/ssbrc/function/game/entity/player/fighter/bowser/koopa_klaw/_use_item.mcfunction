@@ -6,16 +6,16 @@ function ssbrc:game/entity/player/fighter/bowser/fire_breath/update
 
 function ssbrc:game/entity/player/fighter/bowser/fire_breath/particle
 
-execute store result storage ssbrc:temp cache.fire_breath.x double .01 run random value -100..100
-execute store result storage ssbrc:temp cache.fire_breath.y double .01 run random value -100..100
+execute store result storage ssbrc:temp cache.particle.x double .01 run random value -100..100
+execute store result storage ssbrc:temp cache.particle.y double .01 run random value -100..100
 
-execute anchored eyes positioned ^ ^ ^.5 run function ssbrc:game/entity/player/fighter/bowser/fire_breath/step with storage ssbrc:temp cache.fire_breath
+execute anchored eyes positioned ^ ^ ^.5 run function ssbrc:game/entity/player/fighter/bowser/fire_breath/step with storage ssbrc:temp cache.particle
 
-execute store result storage ssbrc:temp cache.fire_breath.x double .01 run random value -100..100
-execute store result storage ssbrc:temp cache.fire_breath.y double .01 run random value -100..100
-execute store result storage ssbrc:temp cache.fire_breath.z double .1 run random value 80..175
+execute store result storage ssbrc:temp cache.particle.x double .01 run random value -100..100
+execute store result storage ssbrc:temp cache.particle.y double .01 run random value -100..100
+execute store result storage ssbrc:temp cache.particle.z double .1 run random value 80..175
 
-execute anchored eyes positioned ^ ^ ^.5 run function ssbrc:game/entity/player/fighter/bowser/fire_breath/step2 with storage ssbrc:temp cache.fire_breath
+execute anchored eyes positioned ^ ^ ^.5 run function ssbrc:game/entity/player/fighter/bowser/fire_breath/step2 with storage ssbrc:temp cache.particle
 
 scoreboard players operation #cache temp = @s charge.1
 scoreboard players operation #cache temp %= #4 const

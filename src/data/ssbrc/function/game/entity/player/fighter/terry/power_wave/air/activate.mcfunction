@@ -1,4 +1,6 @@
-scoreboard players set #n temp 120
-execute positioned ~ ~.75 ~ rotated ~-60 0 run function ssbrc:game/entity/player/fighter/terry/power_wave/air/loop
+particle minecraft:flash{color: [1, .25, .25, 1]} ~ ~ ~ 0 0 0 0 1 force @a
 
-playsound ssbrc:fighter.terry.power_wave.activate.air player @a
+execute positioned ~-1 ~-1 ~-1 as @e[predicate=!ssbrc:owner,predicate=ssbrc:target,dx=1,dy=1,dz=1] run function ssbrc:game/entity/_logic/health/damage/fire {amount: 60, duration: 40, kb_resist: 0, i_frames: 1}
+
+scoreboard players set #n temp 10
+function ssbrc:game/entity/player/fighter/terry/power_wave/air/loop

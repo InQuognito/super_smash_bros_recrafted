@@ -4,6 +4,6 @@ execute unless entity @s[x_rotation=-90..0] run return run function ssbrc:game/e
 
 execute summon minecraft:marker run function ssbrc:game/entity/player/fighter/terry/rising_tackle/init
 
-scoreboard players set @s duration.2 10
+scoreboard players set @s duration.2 8
 
 playsound ssbrc:fighter.terry.rising_tackle.activate player @a
