@@ -1,6 +1,6 @@
 {
 	"textures": {
-		"base": "ssbrc:fighter/terry/item/terry_punch",
+		"base": "ssbrc:fighter/terry/item/hammer_punch",
 		"particle": "ssbrc:miscellaneous/empty"
 	},
 	"elements": [

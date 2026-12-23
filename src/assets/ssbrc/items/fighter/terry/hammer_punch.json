@@ -1,7 +1,7 @@
 {
 	"model": {
 		"type": "minecraft:model",
-		"model": "ssbrc:fighter/terry/item/terry_punch"
+		"model": "ssbrc:fighter/terry/item/hammer_punch"
 	},
 	"hand_animation_on_swap": false
 }

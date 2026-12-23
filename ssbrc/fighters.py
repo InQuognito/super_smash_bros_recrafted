@@ -4042,7 +4042,7 @@ fighters = {
 			'default'
 		],
 		'items': {
-			'terry_punch': {
+			'hammer_punch': {
 				'type': 'custom_hybrid',
 				'stats': {
 					'attack_damage': 45,
@@ -4051,7 +4051,7 @@ fighters = {
 					'cooldown': 1.5
 				},
 				'default': {
-					'name': 'ssbrc.fighter.terry.terry_punch',
+					'name': 'ssbrc.fighter.terry.hammer_punch',
 					'color': 'red'
 				},
 				'gold': {
