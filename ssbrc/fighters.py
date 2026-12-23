@@ -4018,7 +4018,7 @@ fighters = {
 		'series': 'fatal_fury',
 		'stats': {
 			'max_health': 300,
-			'jump_strength': 'low'
+			'jump_strength': 'low',
 			'double_jump_strength': 'low'
 		},
 		'color': 'red',
