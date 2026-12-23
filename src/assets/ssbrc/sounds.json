@@ -3017,6 +3017,96 @@
 			}
 		]
 	},
+	"fighter.terry.power_dunk.activate": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/terry/power_dunk/activate",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
+	"fighter.terry.power_dunk.deactivate": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/terry/power_dunk/deactivate",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
+	"fighter.terry.power_wave.activate.air": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/terry/power_wave/activate/air",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
+	"fighter.terry.power_wave.activate.default": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/terry/power_wave/activate/default",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
+	"fighter.terry.rising_tackle.activate": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/terry/rising_tackle/activate",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
+	"fighter.terry.rising_tackle.1": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/terry/rising_tackle/1",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
+	"fighter.terry.rising_tackle.2": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/terry/rising_tackle/2",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
+	"fighter.terry.rising_tackle.3": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/terry/rising_tackle/3",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
+	"fighter.terry.rising_tackle.4": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/terry/rising_tackle/4",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
+	"fighter.terry.burning_knuckle": {
+		"sounds": [
+			{
+				"name": "ssbrc:fighter/terry/burning_knuckle",
+				"stream": false,
+				"volume": 1.0
+			}
+		]
+	},
 	"fighter.terry.jump": {
 		"sounds": [
 			{
