@@ -115,6 +115,7 @@ scoreboard objectives add rotationX dummy
 scoreboard objectives add rotationX.prev dummy
 scoreboard objectives add rotationY dummy
 scoreboard objectives add rotationY.prev dummy
+scoreboard objectives add safe_fall dummy
 scoreboard objectives add safe_fall_distance dummy
 scoreboard objectives add sandbag.stand_on dummy
 scoreboard objectives add ssbrc.vfx_type dummy

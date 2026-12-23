@@ -33,6 +33,8 @@ execute if score @s immobile matches 1.. run function ssbrc:game/entity/player/f
 
 execute if score @s invincible matches 1.. run function ssbrc:game/entity/player/fighter/_logic/effects/invincible/tick
 
+execute if score @s safe_fall matches 1.. run function ssbrc:game/entity/player/fighter/_logic/effects/safe_fall/tick
+
 execute if score @s shrink matches 1.. run function ssbrc:game/entity/player/fighter/_logic/effects/shrink/tick
 
 execute if score @s silenced matches 1.. run function ssbrc:game/entity/player/fighter/_logic/effects/silenced/tick

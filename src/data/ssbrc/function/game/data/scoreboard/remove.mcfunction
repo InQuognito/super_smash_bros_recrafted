@@ -110,6 +110,7 @@ scoreboard objectives remove reset
 scoreboard objectives remove resource
 scoreboard objectives remove respawn
 scoreboard objectives remove rotation
+scoreboard objectives remove safe_fall
 scoreboard objectives remove safe_fall_distance
 scoreboard objectives remove sandbag.stand_on
 scoreboard objectives remove ssbrc.vfx_type
