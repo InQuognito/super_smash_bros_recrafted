@@ -4040,7 +4040,7 @@ fighters = {
 		],
 		'items': {
 			'terry_punch': {
-				'type': 'hybrid',
+				'type': 'custom_hybrid',
 				'stats': {
 					'attack_damage': 45,
 					'attack_speed': 1.75,

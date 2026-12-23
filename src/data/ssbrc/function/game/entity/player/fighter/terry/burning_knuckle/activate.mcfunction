@@ -1,3 +1,5 @@
+execute unless predicate ssbrc:flag/sneaking run return fail
+
 tag @s add burning_knuckle
 
 scoreboard players set $z player_motion.api.launch 8000
