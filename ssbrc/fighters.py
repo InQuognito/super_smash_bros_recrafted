@@ -4016,7 +4016,10 @@ fighters = {
 	},
 	'terry': {
 		'series': 'fatal_fury',
-		'stats': {},
+		'stats': {
+			'max_health': 300,
+			'double_jump_strength': 'low'
+		},
 		'color': 'red',
 		'alignment': 'hero',
 		'miiverse_posts': 1,
@@ -4030,7 +4033,7 @@ fighters = {
 				'rarity': 'uncommon',
 				'color': 'gold'
 			},
-			'king_of_fighters_xiv': {
+			'kof_14': {
 				'rarity': 'uncommon',
 				'color': 'dark_red'
 			}

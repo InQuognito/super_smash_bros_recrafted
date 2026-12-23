@@ -1,12 +1,7 @@
 {
 	"model": {
-		"type": "minecraft:select",
-		"property": "minecraft:custom_model_data",
-		"cases": [],
-		"fallback": {
-			"type": "minecraft:model",
-			"model": "ssbrc:fighter/terry/item/terry_punch"
-		}
+		"type": "minecraft:model",
+		"model": "ssbrc:fighter/terry/item/terry_punch"
 	},
 	"hand_animation_on_swap": false
 }
