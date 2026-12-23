@@ -6,6 +6,6 @@ execute summon minecraft:marker run function ssbrc:game/entity/player/fighter/te
 
 attribute @s minecraft:gravity modifier add ssbrc:zero -1 add_multiplied_total
 
-scoreboard players set @s duration.2 8
+scoreboard players set @s duration.2 9
 
 playsound ssbrc:fighter.terry.rising_tackle.activate player @a
