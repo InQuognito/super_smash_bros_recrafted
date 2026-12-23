@@ -1,3 +1,5 @@
+tag @s remove anti_form
+
 clear @s *[minecraft:custom_data~{item: "wisdom_keyblade"}]
 clear @s *[minecraft:custom_data~{hand: "secondary"}]
 

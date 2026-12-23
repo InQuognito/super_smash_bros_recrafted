@@ -107,9 +107,7 @@ tag @s remove smoke_grenade
 tag @s remove socom
 
 # Sora
-tag @s remove anti
-tag @s remove valor
-tag @s remove wisdom
+tag @s remove anti_form
 
 # Team Rocket
 tag @s remove destiny_bond

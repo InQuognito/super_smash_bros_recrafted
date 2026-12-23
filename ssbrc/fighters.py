@@ -4018,6 +4018,7 @@ fighters = {
 		'series': 'fatal_fury',
 		'stats': {
 			'max_health': 300,
+			'jump_strength': 'low'
 			'double_jump_strength': 'low'
 		},
 		'color': 'red',
@@ -4047,6 +4048,7 @@ fighters = {
 				'stats': {
 					'attack_damage': 45,
 					'attack_speed': 1.75,
+					'hitbox_margin': 0.6,
 					'cooldown_group': 'terry/power_wave',
 					'cooldown': 1.5
 				},
