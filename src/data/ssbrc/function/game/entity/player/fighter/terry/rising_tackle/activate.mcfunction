@@ -6,6 +6,6 @@ execute summon minecraft:marker run function ssbrc:game/entity/player/fighter/te
 
 effect give @s minecraft:slow_falling 1 0 true
 
-scoreboard players set @s duration.2 20
+scoreboard players set @s duration.2 10
 
 playsound ssbrc:fighter.terry.rising_tackle.activate player @a
