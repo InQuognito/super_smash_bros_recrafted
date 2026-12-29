@@ -1,6 +1,1 @@
-{
-	"parent": "ssbrc:template/player/steve/full",
-	"textures": {
-		"base": "ssbrc:fighter/ryu/skin/full"
-	}
-}
+{"parent":"ssbrc:template/player/steve/full","textures":{"base":"ssbrc:fighter/ryu/skin/full"}}

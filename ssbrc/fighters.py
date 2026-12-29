@@ -3281,10 +3281,8 @@ fighters = {
 				'color': 'white'
 			}
 		},
-		'true_forms': True,
 		'forms': [
-			'default',
-			'evil'
+			'default'
 		],
 		'items': {
 			'collarbone_breaker': {

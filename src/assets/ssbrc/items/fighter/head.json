@@ -2335,105 +2335,35 @@
 								{
 									"when": "gold",
 									"model": {
-										"type": "minecraft:select",
-										"property": "minecraft:custom_model_data",
-										"index": 2,
-										"cases": [
-											{
-												"when": "evil",
-												"model": {
-													"type": "minecraft:model",
-													"model": "ssbrc:fighter/ryu/skin/gold/evil"
-												}
-											}
-										],
-										"fallback": {
-											"type": "minecraft:model",
-											"model": "ssbrc:fighter/ryu/skin/gold/default"
-										}
+										"type": "minecraft:model",
+										"model": "ssbrc:fighter/ryu/skin/gold/default"
 									}
 								},
 								{
 									"when": "super_turbo",
 									"model": {
-										"type": "minecraft:select",
-										"property": "minecraft:custom_model_data",
-										"index": 2,
-										"cases": [
-											{
-												"when": "evil",
-												"model": {
-													"type": "minecraft:model",
-													"model": "ssbrc:fighter/ryu/skin/super_turbo/evil"
-												}
-											}
-										],
-										"fallback": {
-											"type": "minecraft:model",
-											"model": "ssbrc:fighter/ryu/skin/super_turbo/default"
-										}
+										"type": "minecraft:model",
+										"model": "ssbrc:fighter/ryu/skin/super_turbo/default"
 									}
 								},
 								{
 									"when": "hot_ryu",
 									"model": {
-										"type": "minecraft:select",
-										"property": "minecraft:custom_model_data",
-										"index": 2,
-										"cases": [
-											{
-												"when": "evil",
-												"model": {
-													"type": "minecraft:model",
-													"model": "ssbrc:fighter/ryu/skin/hot_ryu/evil"
-												}
-											}
-										],
-										"fallback": {
-											"type": "minecraft:model",
-											"model": "ssbrc:fighter/ryu/skin/hot_ryu/default"
-										}
+										"type": "minecraft:model",
+										"model": "ssbrc:fighter/ryu/skin/hot_ryu/default"
 									}
 								},
 								{
 									"when": "iron_fist",
 									"model": {
-										"type": "minecraft:select",
-										"property": "minecraft:custom_model_data",
-										"index": 2,
-										"cases": [
-											{
-												"when": "evil",
-												"model": {
-													"type": "minecraft:model",
-													"model": "ssbrc:fighter/ryu/skin/iron_fist/evil"
-												}
-											}
-										],
-										"fallback": {
-											"type": "minecraft:model",
-											"model": "ssbrc:fighter/ryu/skin/iron_fist/default"
-										}
+										"type": "minecraft:model",
+										"model": "ssbrc:fighter/ryu/skin/iron_fist/default"
 									}
 								}
 							],
 							"fallback": {
-								"type": "minecraft:select",
-								"property": "minecraft:custom_model_data",
-								"index": 2,
-								"cases": [
-									{
-										"when": "evil",
-										"model": {
-											"type": "minecraft:model",
-											"model": "ssbrc:fighter/ryu/skin/default/evil"
-										}
-									}
-								],
-								"fallback": {
-									"type": "minecraft:model",
-									"model": "ssbrc:fighter/ryu/skin/default/default"
-								}
+								"type": "minecraft:model",
+								"model": "ssbrc:fighter/ryu/skin/default/default"
 							}
 						}
 					},

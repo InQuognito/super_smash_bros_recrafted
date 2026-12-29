@@ -1,4 +1,4 @@
-scoreboard players set @s health 100
+scoreboard players set @s health 125
 
 tag @s add cloaked
 

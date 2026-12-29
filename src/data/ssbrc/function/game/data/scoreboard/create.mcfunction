@@ -57,6 +57,11 @@ scoreboard objectives add hud dummy
 scoreboard objectives add id dummy
 scoreboard objectives add immobile dummy
 scoreboard objectives add influence dummy
+scoreboard objectives add input.back dummy
+scoreboard objectives add input.forward dummy
+scoreboard objectives add input.jump dummy
+scoreboard objectives add input.left dummy
+scoreboard objectives add input.right dummy
 scoreboard objectives add invincible dummy
 scoreboard objectives add item_count dummy
 scoreboard objectives add jump dummy

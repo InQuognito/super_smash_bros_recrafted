@@ -1,6 +1,1 @@
-{
-	"parent": "ssbrc:fighter/ryu/item/collarbone_breaker/parent",
-	"textures": {
-		"base": "ssbrc:fighter/ryu/item/collarbone_breaker/gold"
-	}
-}
+{"parent":"ssbrc:fighter/ryu/item/collarbone_breaker/parent","textures":{"base":"ssbrc:fighter/ryu/item/collarbone_breaker/gold"}}
