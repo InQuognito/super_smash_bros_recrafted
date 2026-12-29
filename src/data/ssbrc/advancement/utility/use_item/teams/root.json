@@ -1,8 +1,0 @@
-{
-	"parent": "ssbrc:utility/use_item/root",
-	"criteria": {
-		"requirement": {
-			"trigger": "minecraft:impossible"
-		}
-	}
-}

@@ -16,7 +16,7 @@ teleport @e[type=minecraft:item,distance=..1] @s
 
 execute as @a[tag=cloaked,distance=..10] run function ssbrc:game/entity/player/fighter/_logic/effects/glowing/uncloak
 
-execute if data entity @s[scores={cooldown=..0}] data{command: "stop"} facing entity @n[predicate=ssbrc:target,distance=.1..3,predicate=!ssbrc:owner] eyes run function ssbrc:game/entity/yar_drone/projectile/activate
+execute if data entity @s[scores={cooldown=..0}] data{command: "stop"} facing entity @n[predicate=ssbrc:target,distance=.1..3,predicate=!ssbrc:owner,predicate=!ssbrc:team_match] eyes run function ssbrc:game/entity/yar_drone/projectile/activate
 
 execute if data entity @s data{command: "recall"} positioned ~-.5 ~-.5 ~-.5 as @a[predicate=ssbrc:owner,limit=1,dx=0] run function ssbrc:game/entity/yar_drone/recall
 

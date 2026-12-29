@@ -36,6 +36,636 @@
 				"type": "minecraft:run_command",
 				"command": "execute in ssbrc:victory_podium run tp @s 0 0 0 0 0"
 			}
+		},
+		{
+			"label": "final_destination - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/final_destination run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "final_destination - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/final_destination run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "battlefield - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/battlefield run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "battlefield - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/battlefield run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "big_battlefield - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/big_battlefield run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "big_battlefield - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/big_battlefield run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "mushroom_kingdom - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/mushroom_kingdom run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "mushroom_kingdom - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/mushroom_kingdom run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "luigis_mansion - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/luigis_mansion run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "luigis_mansion - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/luigis_mansion run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "bowsers_castle - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/bowsers_castle run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "bowsers_castle - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/bowsers_castle run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "jungle_japes - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/jungle_japes run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "jungle_japes - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/jungle_japes run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "frozen_hijinx - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/frozen_hijinx run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "frozen_hijinx - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/frozen_hijinx run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "great_plateau - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/great_plateau run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "great_plateau - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/great_plateau run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "great_bay - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/great_bay run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "great_bay - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/great_bay run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "hyrule_castle - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/hyrule_castle run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "hyrule_castle - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/hyrule_castle run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "planet_zebes - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/planet_zebes run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "planet_zebes - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/planet_zebes run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "pyrosphere - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/pyrosphere run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "pyrosphere - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/pyrosphere run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "dream_land - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/dream_land run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "dream_land - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/dream_land run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "fountain_of_dreams - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/fountain_of_dreams run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "fountain_of_dreams - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/fountain_of_dreams run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "sector_z - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/sector_z run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "sector_z - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/sector_z run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "pallet_town - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/pallet_town run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "pallet_town - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/pallet_town run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "lake_of_rage - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/lake_of_rage run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "lake_of_rage - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/lake_of_rage run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "hoenn_pokemon_league - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/hoenn_pokemon_league run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "hoenn_pokemon_league - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/hoenn_pokemon_league run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "spear_pillar - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/spear_pillar run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "spear_pillar - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/spear_pillar run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "saturn_valley - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/saturn_valley run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "saturn_valley - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/saturn_valley run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "magicant - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/magicant run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "magicant - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/magicant run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "sand_ocean - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/sand_ocean run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "sand_ocean - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/sand_ocean run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "icicle_mountain - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/icicle_mountain run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "icicle_mountain - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/icicle_mountain run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "castle_siege - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/castle_siege run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "castle_siege - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/castle_siege run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "flat_zone - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/flat_zone run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "flat_zone - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/flat_zone run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "palutenas_temple - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/palutenas_temple run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "palutenas_temple - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/palutenas_temple run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "garden_of_hope - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/garden_of_hope run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "garden_of_hope - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/garden_of_hope run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "miiverse - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/miiverse run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "miiverse - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/miiverse run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "green_hill_zone - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/green_hill_zone run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "green_hill_zone - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/green_hill_zone run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "gyromite - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/gyromite run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "gyromite - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/gyromite run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "tortimer_island - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/tortimer_island run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "tortimer_island - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/tortimer_island run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "wily_castle - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/wily_castle run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "wily_castle - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/wily_castle run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "pac_maze - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/pac_maze run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "pac_maze - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/pac_maze run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "suzaku_castle - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/suzaku_castle run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "suzaku_castle - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/suzaku_castle run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "midgar - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/midgar run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "midgar - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/midgar run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "draculas_castle - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/draculas_castle run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "draculas_castle - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/draculas_castle run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "shadow_moses_island - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/shadow_moses_island run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "shadow_moses_island - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/shadow_moses_island run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "mementos - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/mementos run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "mementos - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/mementos run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "yggdrasils_altar - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/yggdrasils_altar run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "yggdrasils_altar - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/yggdrasils_altar run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "minecraft_world - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/minecraft_world run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "minecraft_world - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/minecraft_world run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "hollow_bastion - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/hollow_bastion run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "hollow_bastion - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/hollow_bastion run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "tower_of_fate - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/tower_of_fate run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "tower_of_fate - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/tower_of_fate run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "acropolis_graveyard - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/acropolis_graveyard run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "acropolis_graveyard - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/acropolis_graveyard run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "planet_epp - Smash",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:smash/planet_epp run tp @s 0 0 0 0 0"
+			}
+		},
+		{
+			"label": "planet_epp - CTF",
+			"action": {
+				"type": "minecraft:run_command",
+				"command": "execute in ssbrc:ctf/planet_epp run tp @s 0 0 0 0 0"
+			}
 		}
 	]
 }

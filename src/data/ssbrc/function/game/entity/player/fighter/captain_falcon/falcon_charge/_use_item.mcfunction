@@ -1,4 +1,4 @@
-execute if score @s health matches 41.. run scoreboard players add @s damage 40
+execute if score @s health matches 41.. run function ssbrc:game/entity/_logic/health/damage/generic {amount: 40, kb_resist: 1, i_frames: 0}
 
 playsound ssbrc:fighter.captain_falcon.falcon_charge.activate player @a
 

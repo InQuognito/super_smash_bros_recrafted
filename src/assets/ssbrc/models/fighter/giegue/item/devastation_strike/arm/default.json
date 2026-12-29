@@ -1,0 +1,6 @@
+{
+	"parent": "ssbrc:fighter/giegue/item/devastation_strike/arm/parent",
+	"textures": {
+		"base": "ssbrc:fighter/giegue/item/devastation_strike/arm/default"
+	}
+}

@@ -41,7 +41,7 @@
 			"label": "Print Mainhand Data",
 			"action": {
 				"type": "minecraft:run_command",
-				"command": "data get entity @s SelectedItem.components.\"minecraft:custom_data\""
+				"command": "data get entity @s SelectedItem.components"
 			}
 		}
 	]

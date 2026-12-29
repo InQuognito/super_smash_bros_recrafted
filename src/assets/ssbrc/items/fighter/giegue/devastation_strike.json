@@ -6,15 +6,86 @@
 			{
 				"when": "gui",
 				"model": {
-					"type": "minecraft:model",
-					"model": "ssbrc:fighter/giegue/item/devastation_strike/icon"
+					"type": "minecraft:select",
+					"property": "minecraft:custom_model_data",
+					"index": 1,
+					"cases": [
+						{
+							"when": "manga",
+							"model": {
+								"type": "minecraft:model",
+								"model": "ssbrc:fighter/giegue/item/devastation_strike/icon/manga"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "ssbrc:fighter/giegue/item/devastation_strike/icon/default"
+					}
 				}
 			}
 		],
-			"fallback": {
-			"type": "minecraft:model",
-			"model": "ssbrc:fighter/giegue/item/devastation_strike/model"
+		"fallback": {
+			"type": "minecraft:composite",
+			"models": [
+				{
+					"type": "minecraft:select",
+					"property": "minecraft:custom_model_data",
+					"index": 1,
+					"cases": [
+						{
+							"when": "gold",
+							"model": {
+								"type": "minecraft:model",
+								"model": "ssbrc:fighter/giegue/item/devastation_strike/arm/gold"
+							}
+						},
+						{
+							"when": "moonside",
+							"model": {
+								"type": "minecraft:model",
+								"model": "ssbrc:fighter/giegue/item/devastation_strike/arm/moonside"
+							}
+						},
+						{
+							"when": "manga",
+							"model": {
+								"type": "minecraft:model",
+								"model": "ssbrc:fighter/giegue/item/devastation_strike/arm/manga"
+							}
+						},
+						{
+							"when": "niiue",
+							"model": {
+								"type": "minecraft:model",
+								"model": "ssbrc:fighter/giegue/item/devastation_strike/arm/niiue"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "ssbrc:fighter/giegue/item/devastation_strike/arm/default"
+					}
+				},
+				{
+					"type": "minecraft:select",
+					"property": "minecraft:custom_model_data",
+					"index": 1,
+					"cases": [
+						{
+							"when": "manga",
+							"model": {
+								"type": "minecraft:model",
+								"model": "ssbrc:fighter/giegue/item/devastation_strike/spiral/manga"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "ssbrc:fighter/giegue/item/devastation_strike/spiral/default"
+					}
+				}
+			]
 		}
-	},
-	"hand_animation_on_swap": false
+	}
 }

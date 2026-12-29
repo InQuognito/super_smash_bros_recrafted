@@ -1412,7 +1412,7 @@ fighters = {
 			'default'
 		],
 		'items': {
-			'grenade': {
+			'wolf_grenade': {
 				'type': 'bow',
 				'stats': {
 				},
