@@ -4044,7 +4044,7 @@ fighters = {
 			'hammer_punch': {
 				'type': 'custom_hybrid',
 				'stats': {
-					'attack_damage': 60,
+					'attack_damage': 70,
 					'attack_speed': 1.75,
 					'hitbox_margin': 0.6,
 					'cooldown_group': 'terry/power_wave',

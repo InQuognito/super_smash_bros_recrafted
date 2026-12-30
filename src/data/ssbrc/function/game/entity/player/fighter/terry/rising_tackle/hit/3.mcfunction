@@ -1,3 +1,3 @@
-execute as @e[predicate=ssbrc:target,predicate=!ssbrc:owner,dy=1] run function ssbrc:game/entity/_logic/health/damage/generic {amount: 30, kb_resist: 0, i_frames: 0}
+execute as @e[predicate=ssbrc:target,predicate=!ssbrc:owner,dy=1] run function ssbrc:game/entity/player/fighter/terry/rising_tackle/hit/start
 
 playsound ssbrc:fighter.terry.rising_tackle.3 player @a
