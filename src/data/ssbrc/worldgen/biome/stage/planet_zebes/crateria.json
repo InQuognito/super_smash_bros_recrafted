@@ -15,7 +15,5 @@
 	},
 	"features": [],
 	"has_precipitation": true,
-	"spawn_costs": {},
-	"spawners": {},
 	"temperature": 0.8
 }
